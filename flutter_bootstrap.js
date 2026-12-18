@@ -42,6 +42,15 @@ _flutter.buildConfig = {"engineRevision":"95122026668d749d712dbdb069255e7385e502
 
 
 window.addEventListener('flutter-first-frame',()=>{
-  if('serviceWorker' in navigator) navigator.serviceWorker.register('./offline.js').catch(console.warn)
+  if(!('serviceWorker' in navigator)) return
+  const sw=navigator.serviceWorker
+  if(sw.controller) sw.addEventListener('controllerchange',()=>{
+    const button=document.createElement('button')
+    button.textContent='更新しました。再読み込み'
+    button.style.cssText='position:fixed;top:5%;left:50%;transform:translateX(-50%);z-index:99999;white-space:nowrap'
+    button.onclick=()=>location.reload()
+    document.body.append(button)
+  },{once:true})
+  sw.register('./offline.js',{updateViaCache:'none'}).catch(console.warn)
 },{once:true})
 _flutter.loader.load({});
