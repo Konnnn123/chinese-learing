@@ -3821,5 +3821,515 @@
     "history": [
       "2026-12-18 Microsoft Yaoyao 1x 3c71b2e0f9b011a341eb7a82ad58d87fba46aa3ece9fd8cc0709ef769d007d0c"
     ]
+  },
+  {
+    "id": "ou_a",
+    "category": "audio",
+    "description": "a · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_a_v4007a221f1a34b4a.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 63–138 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_a_slow",
+    "category": "audio",
+    "description": "a · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_a_slow_v300ffe2560a544ce.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 63–138 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_e",
+    "category": "audio",
+    "description": "e · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_e_vf9759ae00ef9a362.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 286–363 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_e_slow",
+    "category": "audio",
+    "description": "e · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_e_slow_v1507c639875db78f.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 286–363 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_i",
+    "category": "audio",
+    "description": "i · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_i_v4e43ab8e9f5e521d.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 495–575 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_i_slow",
+    "category": "audio",
+    "description": "i · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_i_slow_v5c1a8405b83b5b98.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 495–575 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_o",
+    "category": "audio",
+    "description": "o · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_o_v9a7332d8a76128ab.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 764–849 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_o_slow",
+    "category": "audio",
+    "description": "o · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_o_slow_vfd20aec21335f6a2.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 764–849 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_u",
+    "category": "audio",
+    "description": "u · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_u_vbddfe46b28de4864.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 1010–1094 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_u_slow",
+    "category": "audio",
+    "description": "u · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_u_slow_v309fbbd6d3bb0120.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 1010–1094 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_umlaut",
+    "category": "audio",
+    "description": "ü · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_umlaut_vdc49cfec4109b218.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 1278–1375 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_umlaut_slow",
+    "category": "audio",
+    "description": "ü · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_umlaut_slow_v23ce60e5315fe1d8.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-01.mp3 SHA256 2ed986172296a076e0627367d3680c4ae163b8a8a648fba2f045609124ce4dfc",
+      "Cut 1278–1375 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_an",
+    "category": "audio",
+    "description": "an · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_an_vce358668ddc0edac.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-02.mp3 SHA256 5d83c2de1e776e10e4708146dfd7268dd185cf2fdef2fffbe9640e23f821b69d",
+      "Cut 696–785 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_an_slow",
+    "category": "audio",
+    "description": "an · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_an_slow_ve7d05ed047139eb3.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-02.mp3 SHA256 5d83c2de1e776e10e4708146dfd7268dd185cf2fdef2fffbe9640e23f821b69d",
+      "Cut 696–785 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_ang",
+    "category": "audio",
+    "description": "ang · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_ang_v07dc7f759ff83798.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-02.mp3 SHA256 5d83c2de1e776e10e4708146dfd7268dd185cf2fdef2fffbe9640e23f821b69d",
+      "Cut 1026–1120 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_ang_slow",
+    "category": "audio",
+    "description": "ang · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_ang_slow_v825a8850444f26a8.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-02.mp3 SHA256 5d83c2de1e776e10e4708146dfd7268dd185cf2fdef2fffbe9640e23f821b69d",
+      "Cut 1026–1120 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_ong",
+    "category": "audio",
+    "description": "ong · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_ong_veb642531abfa0590.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-02.mp3 SHA256 5d83c2de1e776e10e4708146dfd7268dd185cf2fdef2fffbe9640e23f821b69d",
+      "Cut 1613–1707 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_ong_slow",
+    "category": "audio",
+    "description": "ong · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_ong_slow_v38082c70f8724bb4.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-02.mp3 SHA256 5d83c2de1e776e10e4708146dfd7268dd185cf2fdef2fffbe9640e23f821b69d",
+      "Cut 1613–1707 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_in",
+    "category": "audio",
+    "description": "in · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_in_vd0adf62673d00d3c.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-03.mp3 SHA256 d70f387b334a58a122e4baf424fdff25dfbb40ce8b31818508a0ad11a5579c3b",
+      "Cut 1585–1683 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_in_slow",
+    "category": "audio",
+    "description": "in · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_in_slow_vea2c654f1fb497e6.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-03.mp3 SHA256 d70f387b334a58a122e4baf424fdff25dfbb40ce8b31818508a0ad11a5579c3b",
+      "Cut 1585–1683 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_ing",
+    "category": "audio",
+    "description": "ing · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_ing_v510571a7e2e4577a.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-03.mp3 SHA256 d70f387b334a58a122e4baf424fdff25dfbb40ce8b31818508a0ad11a5579c3b",
+      "Cut 1903–2001 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_ing_slow",
+    "category": "audio",
+    "description": "ing · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_ing_slow_vbbaca1cb049f9629.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-03.mp3 SHA256 d70f387b334a58a122e4baf424fdff25dfbb40ce8b31818508a0ad11a5579c3b",
+      "Cut 1903–2001 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_en",
+    "category": "audio",
+    "description": "en · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_en_v61d4383c285e82de.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-04.mp3 SHA256 301a194779308f8ee7a00699acb8106b3b2bb22b0f9e07a73bf8a8aa337c15ce",
+      "Cut 450–537 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_en_slow",
+    "category": "audio",
+    "description": "en · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_en_slow_v7f7e8f9cb0af4e88.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-04.mp3 SHA256 301a194779308f8ee7a00699acb8106b3b2bb22b0f9e07a73bf8a8aa337c15ce",
+      "Cut 450–537 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_eng",
+    "category": "audio",
+    "description": "eng · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_eng_v6f1d3f17ba901b7e.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-04.mp3 SHA256 301a194779308f8ee7a00699acb8106b3b2bb22b0f9e07a73bf8a8aa337c15ce",
+      "Cut 790–883 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_eng_slow",
+    "category": "audio",
+    "description": "eng · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_eng_slow_v6a26929a96ad8595.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-04.mp3 SHA256 301a194779308f8ee7a00699acb8106b3b2bb22b0f9e07a73bf8a8aa337c15ce",
+      "Cut 790–883 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_un",
+    "category": "audio",
+    "description": "un · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_un_v5852cdd896f0d509.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-05-new.mp3 SHA256 dd610dcdbc75667ae56c99d2ebde062dd4023b7c317101f36c1c69b678ba6a0a",
+      "Cut 1417–1493 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_un_slow",
+    "category": "audio",
+    "description": "un · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_un_slow_v094e07e1fa99f579.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-05-new.mp3 SHA256 dd610dcdbc75667ae56c99d2ebde062dd4023b7c317101f36c1c69b678ba6a0a",
+      "Cut 1417–1493 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
+  },
+  {
+    "id": "ou_umlaut_n",
+    "category": "audio",
+    "description": "ün · The Open University · 1x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_umlaut_n_vc19cbf2a9a2c83a9.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-06.mp3 SHA256 5001686170103251d7ef8fe0f8e8538ee64ec2c5e4268a4b662d4b2bd7a3aa68",
+      "Cut 616–735 cs, mono 24 kHz, peak normalized, tempo 1"
+    ]
+  },
+  {
+    "id": "ou_umlaut_n_slow",
+    "category": "audio",
+    "description": "ün · The Open University · 0.8x",
+    "version": "1",
+    "style_version": "",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "© The Open University. Getting started with Chinese 1, Pronunciation Guide §1.1. https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "status": "draft",
+    "path": "assets/media/ou_umlaut_n_slow_vc35e0f40d062b2d5.wav",
+    "history": [
+      "2026-12-18 l197-pronunciation-06.mp3 SHA256 5001686170103251d7ef8fe0f8e8538ee64ec2c5e4268a4b662d4b2bd7a3aa68",
+      "Cut 616–735 cs, mono 24 kHz, peak normalized, tempo 0.8"
+    ]
   }
 ]

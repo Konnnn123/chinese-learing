@@ -708,7 +708,11 @@
           "art": "intro_sounds",
           "demo": "vowel_a",
           "hint": "口を大きく開く音",
-          "recording": "第1課・練習カード 19"
+          "recording": "第1課・練習カード 19",
+          "finalSample": {
+            "audio": "ou_a",
+            "slow": "ou_a_slow"
+          }
         },
         "lips": [
           0.72,
@@ -732,7 +736,11 @@
           "art": "intro_sounds",
           "demo": "vowel_o",
           "hint": "唇を丸くする音",
-          "recording": "第1課・練習カード 19"
+          "recording": "第1課・練習カード 19",
+          "finalSample": {
+            "audio": "ou_o",
+            "slow": "ou_o_slow"
+          }
         },
         "lips": [
           0.44,
@@ -756,7 +764,11 @@
           "art": "intro_sounds",
           "demo": "vowel_e",
           "hint": "唇を丸めずに出す音",
-          "recording": "第1課・練習カード 19"
+          "recording": "第1課・練習カード 19",
+          "finalSample": {
+            "audio": "ou_e",
+            "slow": "ou_e_slow"
+          }
         },
         "lips": [
           0.67,
@@ -780,7 +792,11 @@
           "art": "intro_sounds",
           "demo": "vowel_i",
           "hint": "唇を横に引く音",
-          "recording": "第1課・練習カード 19"
+          "recording": "第1課・練習カード 19",
+          "finalSample": {
+            "audio": "ou_i",
+            "slow": "ou_i_slow"
+          }
         },
         "lips": [
           0.82,
@@ -804,7 +820,11 @@
           "art": "intro_sounds",
           "demo": "vowel_u",
           "hint": "唇をすぼめる音",
-          "recording": "第1課・練習カード 19"
+          "recording": "第1課・練習カード 19",
+          "finalSample": {
+            "audio": "ou_u",
+            "slow": "ou_u_slow"
+          }
         },
         "lips": [
           0.31,
@@ -828,7 +848,11 @@
           "art": "intro_sounds",
           "demo": "vowel_umlaut",
           "hint": "「イ」の舌で唇を丸める音",
-          "recording": "第1課・練習カード 19"
+          "recording": "第1課・練習カード 19",
+          "finalSample": {
+            "audio": "ou_umlaut",
+            "slow": "ou_umlaut_slow"
+          }
         },
         "lips": [
           0.34,
@@ -1033,7 +1057,11 @@
           "demo": "nasal_an",
           "art": "intro_sounds",
           "hint": "舌先で止める音",
-          "recording": "第6課・練習カード 45"
+          "recording": "第6課・練習カード 45",
+          "finalSample": {
+            "audio": "ou_an",
+            "slow": "ou_an_slow"
+          }
         },
         "sourceClip": "audios/audio-669ad56ec04d3.mp3",
         "status": "draft",
@@ -1057,7 +1085,11 @@
           "demo": "nasal_en",
           "art": "intro_sounds",
           "hint": "舌先で止める音",
-          "recording": "第6課・練習カード 45"
+          "recording": "第6課・練習カード 45",
+          "finalSample": {
+            "audio": "ou_en",
+            "slow": "ou_en_slow"
+          }
         },
         "sourceClip": "audios/audio-669ad5834ca4b.mp3",
         "status": "draft",
@@ -1081,7 +1113,11 @@
           "demo": "nasal_in",
           "art": "intro_sounds",
           "hint": "舌先で止める音",
-          "recording": "第6課・練習カード 45"
+          "recording": "第6課・練習カード 45",
+          "finalSample": {
+            "audio": "ou_in",
+            "slow": "ou_in_slow"
+          }
         },
         "sourceClip": "audios/audio-669ad5a8b6927.mp3",
         "status": "draft",
@@ -1105,7 +1141,11 @@
           "demo": "nasal_un",
           "art": "intro_sounds",
           "hint": "舌先で止める音",
-          "recording": "第7課・練習カード 57"
+          "recording": "第7課・練習カード 57",
+          "finalSample": {
+            "audio": "ou_un",
+            "slow": "ou_un_slow"
+          }
         },
         "sourceClip": "audios/audio-669f221fd3293.mp3",
         "status": "draft",
@@ -1130,7 +1170,11 @@
           "demo": "nasal_umlaut_n",
           "art": "intro_sounds",
           "hint": "舌先で止める音",
-          "recording": "第6課・練習カード 45"
+          "recording": "第6課・練習カード 45",
+          "finalSample": {
+            "audio": "ou_umlaut_n",
+            "slow": "ou_umlaut_n_slow"
+          }
         },
         "sourceClip": "audios/audio-669ad5c33cf0e.mp3",
         "status": "draft",
@@ -1155,7 +1199,11 @@
           "demo": "nasal_ang",
           "art": "intro_sounds",
           "hint": "舌の奥で止める音",
-          "recording": "第6課・練習カード 45"
+          "recording": "第6課・練習カード 45",
+          "finalSample": {
+            "audio": "ou_ang",
+            "slow": "ou_ang_slow"
+          }
         },
         "sourceClip": "audios/audio-669ad60fe18e2.mp3",
         "status": "draft",
@@ -1179,7 +1227,11 @@
           "demo": "nasal_eng",
           "art": "intro_sounds",
           "hint": "舌の奥で止める音",
-          "recording": "第6課・練習カード 45"
+          "recording": "第6課・練習カード 45",
+          "finalSample": {
+            "audio": "ou_eng",
+            "slow": "ou_eng_slow"
+          }
         },
         "sourceClip": "audios/audio-669ad6201c87b.mp3",
         "status": "draft",
@@ -1203,7 +1255,11 @@
           "demo": "nasal_ing",
           "art": "intro_sounds",
           "hint": "舌の奥で止める音",
-          "recording": "第6課・練習カード 45"
+          "recording": "第6課・練習カード 45",
+          "finalSample": {
+            "audio": "ou_ing",
+            "slow": "ou_ing_slow"
+          }
         },
         "sourceClip": "audios/audio-669ad62cedb49.mp3",
         "status": "draft",
@@ -1227,7 +1283,11 @@
           "demo": "nasal_ong",
           "art": "intro_sounds",
           "hint": "舌の奥で止める音",
-          "recording": "第6課・練習カード 45"
+          "recording": "第6課・練習カード 45",
+          "finalSample": {
+            "audio": "ou_ong",
+            "slow": "ou_ong_slow"
+          }
         },
         "sourceClip": "audios/audio-669ad63d1bb9d.mp3",
         "status": "draft",
@@ -1323,7 +1383,7 @@
             "practice"
           ],
           "demo": "tone_mama",
-            "preview": "tone_mama_preview",
+          "preview": "tone_mama_preview",
           "recording": "第20課・妈妈"
         },
         "example": {
@@ -1718,7 +1778,16 @@
   ],
   "upcoming": {},
   "review": {
-    "imageConflicts": [["lie", "dog"], ["meal", "rice"]],
+    "imageConflicts": [
+      [
+        "lie",
+        "dog"
+      ],
+      [
+        "meal",
+        "rice"
+      ]
+    ],
     "weights": [
       60,
       30,
