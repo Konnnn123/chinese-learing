@@ -3805,5 +3805,21 @@
       "2026-12-17 例句试听",
       "6e572aca-7c7e-4e3e-85ff-31a9a7acc430 Yaoyao preview"
     ]
+  },
+  {
+    "id": "tone_mama_preview",
+    "category": "audio",
+    "description": "妈妈 māma",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "轻声例词合成试听，待校对",
+    "status": "draft",
+    "path": "assets/media/tone_mama_preview_v3c71b2e0f9b011a3.wav",
+    "history": [
+      "2026-12-18 Microsoft Yaoyao 1x 3c71b2e0f9b011a341eb7a82ad58d87fba46aa3ece9fd8cc0709ef769d007d0c"
+    ]
   }
 ]
