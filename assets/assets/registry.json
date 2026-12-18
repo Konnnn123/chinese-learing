@@ -1,0 +1,3809 @@
+[
+  {
+    "id": "mouth_b",
+    "category": "diagram",
+    "description": "b 口型示意图",
+    "version": "0.1",
+    "references": [],
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "",
+    "notes": ""
+  },
+  {
+    "id": "art_eight",
+    "category": "illustration",
+    "description": "八",
+    "version": "0.1",
+    "references": [
+      "concept_board"
+    ],
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "",
+    "notes": ""
+  },
+  {
+    "id": "mouth_p",
+    "category": "diagram",
+    "description": "p 口型示意图",
+    "version": "0.1",
+    "references": [],
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "",
+    "notes": ""
+  },
+  {
+    "id": "art_lie",
+    "category": "illustration",
+    "description": "A single small golden puppy lying flat on its belly, side view. Chest, abdomen and chin resting on the ground, front paws stretched forward, hind legs relaxed, eyes open. Show the whole low horizontal pose including tail. No rug or ground plane.",
+    "version": "STYLE-01 / 05A-v1",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/art_lie_v8f748c5de50a5148.webp",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-16T14:34:57.266Z approved assets/media/art_lie.webp → assets/media/art_lie_v8f748c5de50a5148.webp archive/art_lie/fa5fa7c73b670a1b4fb5507d2446058e219e4e731da304c3a83901e74463d005.png 05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/art_lie/fa5fa7c73b670a1b4fb5507d2446058e219e4e731da304c3a83901e74463d005.png",
+    "notes": "05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。"
+  },
+  {
+    "id": "mouth_m",
+    "category": "diagram",
+    "description": "m 口型示意图",
+    "version": "0.1",
+    "references": [],
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "",
+    "notes": ""
+  },
+  {
+    "id": "mouth_f",
+    "category": "diagram",
+    "description": "f 口型示意图",
+    "version": "0.1",
+    "references": [],
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "",
+    "notes": ""
+  },
+  {
+    "id": "mascot_base",
+    "category": "mascot",
+    "description": "resting in a natural loaf pose, three-quarter front view, calm, no props",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "references": [
+      "concept_board",
+      "private_rabbit"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "mascot_listen",
+    "category": "mascot",
+    "description": "sitting naturally, wearing simple muted aqua headphones adapted to the rabbit, listening calmly",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "references": [
+      "concept_board",
+      "private_rabbit"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "mascot_read",
+    "category": "mascot",
+    "description": "sitting beside a small open sage-green book, looking at the pages",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "references": [
+      "concept_board",
+      "private_rabbit"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "mascot_water",
+    "category": "mascot",
+    "description": "gently holding a small muted aqua watering can beside one potted foliage plant, not chewing the plant",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "references": [
+      "concept_board",
+      "private_rabbit"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "mascot_sleep",
+    "category": "mascot",
+    "description": "resting curled comfortably, eyes closed, no props",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "references": [
+      "concept_board",
+      "private_rabbit"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "plant_monstera",
+    "category": "plant",
+    "description": "Monstera deliciosa, mature fenestrated leaves with characteristic splits and holes, simple terracotta pot",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [
+      "concept_board"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "plant_pothos",
+    "category": "plant",
+    "description": "Epipremnum aureum, trailing stems, heart-shaped green leaves with yellow variegation, simple cream pot",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [
+      "concept_board"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "plant_snake",
+    "category": "plant",
+    "description": "Dracaena trifasciata, upright sword-shaped leaves with green banding, simple cream pot",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [
+      "concept_board"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "word_cat",
+    "category": "word",
+    "description": "one orange-and-cream domestic cat sitting, three-quarter front view",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [
+      "concept_board"
+    ],
+    "master": "",
+    "notes": "Phase 02B SVG 占位",
+    "status": "placeholder",
+    "path": "assets/media/word_cat.png",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "word_apple",
+    "category": "word",
+    "description": "one red apple with one small green leaf",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [
+      "concept_board"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "word_rice",
+    "category": "word",
+    "description": "A small loose heap of uncooked short-grain white rice with a few separated dry grains in front. Distinct ivory grains with pale taupe shadows. No bowl, steam, stalks or cooked rice.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [
+      "concept_board"
+    ],
+    "master": "archive/word_rice/cc9845b9a1b499761a7ac699c8f5e7631e18c413d292530ca3275b7957827416.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 eeb6d255-0029-430e-ac36-685d706bd342.png",
+    "status": "approved",
+    "path": "assets/media/word_rice_v6a8574425a6160e7.webp",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:23.305Z approved assets/media/word_rice.webp → assets/media/word_rice_v6a8574425a6160e7.webp archive/word_rice/cc9845b9a1b499761a7ac699c8f5e7631e18c413d292530ca3275b7957827416.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 eeb6d255-0029-430e-ac36-685d706bd342.png"
+    ]
+  },
+  {
+    "id": "word_cooked_rice",
+    "category": "word",
+    "description": "one bowl of cooked white rice",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [
+      "concept_board"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "word_water",
+    "category": "word",
+    "description": "one clear glass containing plain drinking water",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [
+      "concept_board"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "placeholder",
+    "path": "assets/media/word_water.webp",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-16 韵母例词临时图，待审"
+    ]
+  },
+  {
+    "id": "scene_like_cat",
+    "category": "scene",
+    "description": "a person affectionately looking at a cat, simple uncluttered scene",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [
+      "concept_board"
+    ],
+    "master": "",
+    "notes": "",
+    "status": "missing",
+    "path": "",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "garden",
+    "category": "scene",
+    "description": "RABBIT-01 resting between two potted plants",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "references": [
+      "concept_board",
+      "private_rabbit"
+    ],
+    "master": "",
+    "notes": "Phase 02B SVG 占位",
+    "status": "placeholder",
+    "path": "assets/media/garden.png",
+    "history": [
+      "2026-12-13 初始化"
+    ]
+  },
+  {
+    "id": "audio_b",
+    "category": "audio",
+    "description": "bā audio",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/audio_b_veed1126fb9b42c31.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.095Z Microsoft Yaoyao 1x 32f5627e-8689-4f3e-8f30-ce7b42c25eb4 missing → assets/media/audio_b_veed1126fb9b42c31.wav"
+    ]
+  },
+  {
+    "id": "slow_b",
+    "category": "audio",
+    "description": "bā slow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/slow_b_v716f90d3f3301a75.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.120Z Microsoft Yaoyao 0.75x 44187727-e8e9-49c1-ae02-b20a62e7a793 missing → assets/media/slow_b_v716f90d3f3301a75.wav"
+    ]
+  },
+  {
+    "id": "audio_eight",
+    "category": "audio",
+    "description": "bā audio",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/audio_eight_veed1126fb9b42c31.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.095Z Microsoft Yaoyao 1x 32f5627e-8689-4f3e-8f30-ce7b42c25eb4 missing → assets/media/audio_eight_veed1126fb9b42c31.wav"
+    ]
+  },
+  {
+    "id": "slow_eight",
+    "category": "audio",
+    "description": "bā slow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/slow_eight_v716f90d3f3301a75.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.120Z Microsoft Yaoyao 0.75x 44187727-e8e9-49c1-ae02-b20a62e7a793 missing → assets/media/slow_eight_v716f90d3f3301a75.wav"
+    ]
+  },
+  {
+    "id": "audio_p",
+    "category": "audio",
+    "description": "pā audio",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/audio_p_vf2fc5fa8ec6ad3f2.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.109Z Microsoft Yaoyao 1x 2d977fe7-7432-4a1a-84d2-2242427d4efc missing → assets/media/audio_p_vf2fc5fa8ec6ad3f2.wav"
+    ]
+  },
+  {
+    "id": "slow_p",
+    "category": "audio",
+    "description": "pā slow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/slow_p_v423d5e88b8b9c9be.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.132Z Microsoft Yaoyao 0.75x b89cf42e-9dd7-4576-a0ea-6981d59df05f missing → assets/media/slow_p_v423d5e88b8b9c9be.wav"
+    ]
+  },
+  {
+    "id": "audio_lie",
+    "category": "audio",
+    "description": "pā audio",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/audio_lie_vf2fc5fa8ec6ad3f2.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.109Z Microsoft Yaoyao 1x 2d977fe7-7432-4a1a-84d2-2242427d4efc missing → assets/media/audio_lie_vf2fc5fa8ec6ad3f2.wav"
+    ]
+  },
+  {
+    "id": "slow_lie",
+    "category": "audio",
+    "description": "pā slow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/slow_lie_v423d5e88b8b9c9be.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.132Z Microsoft Yaoyao 0.75x b89cf42e-9dd7-4576-a0ea-6981d59df05f missing → assets/media/slow_lie_v423d5e88b8b9c9be.wav"
+    ]
+  },
+  {
+    "id": "audio_m",
+    "category": "audio",
+    "description": "māo audio",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/audio_m_v1b75bd71d5ef0a11.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.172Z Microsoft Yaoyao 1x 6cfc4bd9-4e89-4afe-97cf-bdd116501769 missing → assets/media/audio_m_v1b75bd71d5ef0a11.wav"
+    ]
+  },
+  {
+    "id": "slow_m",
+    "category": "audio",
+    "description": "māo slow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/slow_m_v95815cb74ce7d3bd.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.184Z Microsoft Yaoyao 0.75x 7a2cf4ff-6e0f-4ad8-88b8-beb7e0b67818 missing → assets/media/slow_m_v95815cb74ce7d3bd.wav"
+    ]
+  },
+  {
+    "id": "audio_cat",
+    "category": "audio",
+    "description": "māo audio",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/audio_cat_v1b75bd71d5ef0a11.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.172Z Microsoft Yaoyao 1x 6cfc4bd9-4e89-4afe-97cf-bdd116501769 missing → assets/media/audio_cat_v1b75bd71d5ef0a11.wav"
+    ]
+  },
+  {
+    "id": "slow_cat",
+    "category": "audio",
+    "description": "māo slow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/slow_cat_v95815cb74ce7d3bd.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.184Z Microsoft Yaoyao 0.75x 7a2cf4ff-6e0f-4ad8-88b8-beb7e0b67818 missing → assets/media/slow_cat_v95815cb74ce7d3bd.wav"
+    ]
+  },
+  {
+    "id": "audio_f",
+    "category": "audio",
+    "description": "fàn audio",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/audio_f_ve8fef8fecdfdf5fc.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.196Z Microsoft Yaoyao 1x 30676ca1-ecec-48fb-9cb4-2c64e1236548 missing → assets/media/audio_f_ve8fef8fecdfdf5fc.wav"
+    ]
+  },
+  {
+    "id": "slow_f",
+    "category": "audio",
+    "description": "fàn slow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/slow_f_v846bae50b9a0d9ee.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.209Z Microsoft Yaoyao 0.75x 896c0c66-ee38-44b3-849d-55d7c4db693e missing → assets/media/slow_f_v846bae50b9a0d9ee.wav"
+    ]
+  },
+  {
+    "id": "audio_meal",
+    "category": "audio",
+    "description": "fàn audio",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/audio_meal_ve8fef8fecdfdf5fc.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.196Z Microsoft Yaoyao 1x 30676ca1-ecec-48fb-9cb4-2c64e1236548 missing → assets/media/audio_meal_ve8fef8fecdfdf5fc.wav"
+    ]
+  },
+  {
+    "id": "slow_meal",
+    "category": "audio",
+    "description": "fàn slow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/slow_meal_v846bae50b9a0d9ee.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.209Z Microsoft Yaoyao 0.75x 896c0c66-ee38-44b3-849d-55d7c4db693e missing → assets/media/slow_meal_v846bae50b9a0d9ee.wav"
+    ]
+  },
+  {
+    "id": "audio_like",
+    "category": "audio",
+    "description": "Wǒ xǐhuan māo. audio",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/audio_like_ve5e6767507568154.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.222Z Microsoft Yaoyao 1x aa516da9-2cbe-4331-8fe5-3b8531e93d5d missing → assets/media/audio_like_ve5e6767507568154.wav"
+    ]
+  },
+  {
+    "id": "slow_like",
+    "category": "audio",
+    "description": "Wǒ xǐhuan māo. slow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "",
+    "status": "approved",
+    "path": "assets/media/slow_like_v50a0e5ae4cedf16d.wav",
+    "history": [
+      "2026-12-13 初始化",
+      "2026-12-15T03:38:13.235Z Microsoft Yaoyao 0.75x aa231f76-d494-41f5-8717-d5517e1ff5aa missing → assets/media/slow_like_v50a0e5ae4cedf16d.wav"
+    ]
+  },
+  {
+    "id": "welcome",
+    "category": "scene",
+    "description": "RABBIT-01 resting beside an open book between a trailing pothos and a potted Monstera deliciosa. Low triangular composition, ears fully visible, books below the face.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/welcome_v018daccf1dd3b99c.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T02:45:28.816Z approved assets/media/welcome.webp → assets/media/welcome_v018daccf1dd3b99c.webp archive/welcome/772d4c02c1e83439f5a726085f449b5b07821e823bfed17b45db187aad4b0a7c.png 用户批准 v1。已复核留白低于 8% 的提示，390 dp 页面未见裁切，角色和构图确认。"
+    ],
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "master": "archive/welcome/772d4c02c1e83439f5a726085f449b5b07821e823bfed17b45db187aad4b0a7c.png",
+    "notes": "用户批准 v1。已复核留白低于 8% 的提示，390 dp 页面未见裁切，角色和构图确认。"
+  },
+  {
+    "id": "spot_cat",
+    "category": "illustration",
+    "description": "Seated orange and cream domestic cat, curled tail, readable at thumbnail scale.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_cat_v3903241fc994b5a2.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:47:49.398Z approved assets/media/spot_cat.webp → assets/media/spot_cat_v3903241fc994b5a2.webp archive/spot_cat/ea42eea62c6d5387e52e4cdf488e0a36da4614c20b956d4be00da369a096ceea.png 用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_cat/ea42eea62c6d5387e52e4cdf488e0a36da4614c20b956d4be00da369a096ceea.png",
+    "notes": "用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+  },
+  {
+    "id": "spot_leaf",
+    "category": "illustration",
+    "description": "One mature green Monstera deliciosa leaf with natural splits and fenestrations, short angled stem, no pot.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_leaf_v0a2231c7468d39aa.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:05:53.909Z approved assets/media/spot_leaf.webp → assets/media/spot_leaf_v0a2231c7468d39aa.webp archive/spot_leaf/ddc72e23dee4da74ba54d89367d6b7308a1af178cd3b7b1d0ba307443cfed73e.png 用户批准龟背竹 v2。原图选区留白警告已复核，成品最小留白 8.9%，三个位置未见裁切。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_leaf/ddc72e23dee4da74ba54d89367d6b7308a1af178cd3b7b1d0ba307443cfed73e.png",
+    "notes": "用户批准龟背竹 v2。原图选区留白警告已复核，成品最小留白 8.9%，三个位置未见裁切。"
+  },
+  {
+    "id": "spot_rice",
+    "category": "illustration",
+    "description": "One blue ceramic bowl of steamed white rice, two soft wisps of steam.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_rice_v22b39253668bd7d5.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:47:49.408Z approved assets/media/spot_rice.webp → assets/media/spot_rice_v22b39253668bd7d5.webp archive/spot_rice/af2fecfe614ef1e49fdf0f257842e0106f79f8195949aa5653712c7b7279e215.png 用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_rice/af2fecfe614ef1e49fdf0f257842e0106f79f8195949aa5653712c7b7279e215.png",
+    "notes": "用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+  },
+  {
+    "id": "spot_apple",
+    "category": "illustration",
+    "description": "One red apple with a small leaf.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_apple_vd82988f2ee7dd674.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:47:49.415Z approved assets/media/spot_apple.webp → assets/media/spot_apple_vd82988f2ee7dd674.webp archive/spot_apple/af6185d2adc915f5c7358ad37c6df6528e201e93523b88751176f1b1b366e956.png 用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_apple/af6185d2adc915f5c7358ad37c6df6528e201e93523b88751176f1b1b366e956.png",
+    "notes": "用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+  },
+  {
+    "id": "spot_cup",
+    "category": "illustration",
+    "description": "A ceramic cup with a warm drink and soft steam.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_cup_v6f3c685c969ec74f.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:47:49.422Z approved assets/media/spot_cup.webp → assets/media/spot_cup_v6f3c685c969ec74f.webp archive/spot_cup/5ce57e6fb75fb2dcdcd22464f4e22ed566cd996b5f3b0961d6cc9eefad2470e0.png 用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_cup/5ce57e6fb75fb2dcdcd22464f4e22ed566cd996b5f3b0961d6cc9eefad2470e0.png",
+    "notes": "用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+  },
+  {
+    "id": "spot_bag",
+    "category": "illustration",
+    "description": "Muted blue school backpack with a front pocket.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_bag_v9865c7138754d249.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:47:49.433Z approved assets/media/spot_bag.webp → assets/media/spot_bag_v9865c7138754d249.webp archive/spot_bag/a3b49a2f92144b9298b6fe2ba698e23bb296aedf6f1445fc16028d45371c5755.png 用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_bag/a3b49a2f92144b9298b6fe2ba698e23bb296aedf6f1445fc16028d45371c5755.png",
+    "notes": "用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+  },
+  {
+    "id": "spot_hills",
+    "category": "illustration",
+    "description": "Two rolling green hills with a small pale cloud, simple rising and falling contour.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_hills_v3140e80e48e5e5b0.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:29:01.537Z approved assets/media/spot_hills.webp → assets/media/spot_hills_v3140e80e48e5e5b0.webp archive/spot_hills/3e5b2b312f6b05bd324fa432ce67ea2a7cc143a1605151b1a854e1ba70490857.png 用户批准 Batch 03 四张 v1。已复核三档屏宽的组合预览，保留山丘横向构图。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_hills/3e5b2b312f6b05bd324fa432ce67ea2a7cc143a1605151b1a854e1ba70490857.png",
+    "notes": "用户批准 Batch 03 四张 v1。已复核三档屏宽的组合预览，保留山丘横向构图。"
+  },
+  {
+    "id": "spot_palette",
+    "category": "illustration",
+    "description": "Oval wooden paint palette and one brush.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_palette_v1d34202a23c76f70.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:47:49.441Z approved assets/media/spot_palette.webp → assets/media/spot_palette_v1d34202a23c76f70.webp archive/spot_palette/b510f88a2ad8660da7595813234aea5ab1ad691ae40d505d3f2fabe03eb79b37.png 用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_palette/b510f88a2ad8660da7595813234aea5ab1ad691ae40d505d3f2fabe03eb79b37.png",
+    "notes": "用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+  },
+  {
+    "id": "spot_blocks",
+    "category": "illustration",
+    "description": "Three wooden counting blocks stacked in a triangle, blank faces.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_blocks_vf6ae0aaff6a58cad.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:29:01.544Z approved assets/media/spot_blocks.webp → assets/media/spot_blocks_vf6ae0aaff6a58cad.webp archive/spot_blocks/ac7d2a317c15c5f357cad3e700f9192ae52b20d2cb0d29b740bdbcb745eba2fb.png 用户批准 Batch 03 四张 v1。已复核三档屏宽的组合预览，保留山丘横向构图。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_blocks/ac7d2a317c15c5f357cad3e700f9192ae52b20d2cb0d29b740bdbcb745eba2fb.png",
+    "notes": "用户批准 Batch 03 四张 v1。已复核三档屏宽的组合预览，保留山丘横向构图。"
+  },
+  {
+    "id": "spot_hop",
+    "category": "illustration",
+    "description": "RABBIT-01 in a small natural hop seen in profile, paws clearly separated.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_hop_v95881063197d1acb.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:29:01.466Z approved assets/media/spot_hop.webp → assets/media/spot_hop_v95881063197d1acb.webp archive/spot_hop/e0a54cc0d2d8c6361ece8dc2c30e9cfc4e169a5a105a57771be136df66fafccb.png 用户批准 Batch 03 四张 v1。已复核三档屏宽的组合预览，保留山丘横向构图。"
+    ],
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "master": "archive/spot_hop/e0a54cc0d2d8c6361ece8dc2c30e9cfc4e169a5a105a57771be136df66fafccb.png",
+    "notes": "用户批准 Batch 03 四张 v1。已复核三档屏宽的组合预览，保留山丘横向构图。"
+  },
+  {
+    "id": "spot_heart",
+    "category": "illustration",
+    "description": "Soft coral heart with a gentle smile.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_heart_v974a3dcff79c32e8.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:47:49.449Z approved assets/media/spot_heart.webp → assets/media/spot_heart_v974a3dcff79c32e8.webp archive/spot_heart/9af974590f780d3332388981731c5e62e7beab6ad14da67ea118c7920b19f103.png 用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_heart/9af974590f780d3332388981731c5e62e7beab6ad14da67ea118c7920b19f103.png",
+    "notes": "用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+  },
+  {
+    "id": "spot_chat",
+    "category": "illustration",
+    "description": "Two overlapping empty speech bubbles in sage and cream.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/spot_chat_v1ead02699381215f.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:47:49.457Z approved assets/media/spot_chat.webp → assets/media/spot_chat_v1ead02699381215f.webp archive/spot_chat/bc185222f0a14a1c0791dc619f0b6c259bb8c0285cf65e359d1ead4a100c8f4b.png 用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+    ],
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "archive/spot_chat/bc185222f0a14a1c0791dc619f0b6c259bb8c0285cf65e359d1ead4a100c8f4b.png",
+    "notes": "用户授权代审。已逐张核对主题及画风，360、390、430 dp 组合预览完整。猫和米饭留白较窄但无裁切，背包兔子为装饰。"
+  },
+  {
+    "id": "intro_sounds",
+    "category": "illustration",
+    "description": "RABBIT-01 listening attentively beside an open book, one ear slightly tilted, compact silhouette.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/intro_sounds_vd17027baea1d1a0f.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T02:45:28.845Z approved assets/media/intro_sounds.webp → assets/media/intro_sounds_vd17027baea1d1a0f.webp archive/intro_sounds/9a9370f12c5343207324170bd464e212bea96b67c52dbb832fc84157bef7336d.png 用户批准 v1。已复核留白低于 8% 的提示，390 dp 页面未见裁切，角色和构图确认。"
+    ],
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "master": "archive/intro_sounds/9a9370f12c5343207324170bd464e212bea96b67c52dbb832fc84157bef7336d.png",
+    "notes": "用户批准 v1。已复核留白低于 8% 的提示，390 dp 页面未见裁切，角色和构图确认。"
+  },
+  {
+    "id": "intro_library",
+    "category": "illustration",
+    "description": "RABBIT-01 reading a sage-green book, small sprig of pothos beside it, face fully visible above pages.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/intro_library_v8f87501b5e416092.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T02:45:28.866Z approved assets/media/intro_library.webp → assets/media/intro_library_v8f87501b5e416092.webp archive/intro_library/66bfb012919de30e3278f562be0b0d104c4969b9a5180e281e79e0910d3739bf.png 用户批准 v1。已复核留白低于 8% 的提示，390 dp 页面未见裁切，角色和构图确认。"
+    ],
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "master": "archive/intro_library/66bfb012919de30e3278f562be0b0d104c4969b9a5180e281e79e0910d3739bf.png",
+    "notes": "用户批准 v1。已复核留白低于 8% 的提示，390 dp 页面未见裁切，角色和构图确认。"
+  },
+  {
+    "id": "intro_book",
+    "category": "illustration",
+    "description": "intro_book",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "placeholder",
+    "path": "assets/media/intro_book.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor"
+    ],
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "master": "",
+    "notes": "仮イラスト・未承認"
+  },
+  {
+    "id": "intro_pencil",
+    "category": "illustration",
+    "description": "Short ochre pencil diagonally across a small blank practice notebook.",
+    "version": "0.2",
+    "references": [
+      "concept_board"
+    ],
+    "status": "approved",
+    "path": "assets/media/intro_pencil_v725f3a73c69ad4c2.webp",
+    "history": [
+      "2026-12-13 v0.2 UI temporary watercolor",
+      "2026-12-14T03:29:01.551Z approved assets/media/intro_pencil.webp → assets/media/intro_pencil_v725f3a73c69ad4c2.webp archive/intro_pencil/80044596caafea653dba7f121aee1e131066c479c6a73923c68e2c8a376d4f9e.png 用户批准 Batch 03 四张 v1。已复核三档屏宽的组合预览，保留山丘横向构图。"
+    ],
+    "style_version": "0.1",
+    "character_version": "RABBIT-01",
+    "master": "archive/intro_pencil/80044596caafea653dba7f121aee1e131066c479c6a73923c68e2c8a376d4f9e.png",
+    "notes": "用户批准 Batch 03 四张 v1。已复核三档屏宽的组合预览，保留山丘横向构图。"
+  },
+  {
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "",
+    "notes": "待校对",
+    "id": "initial_b",
+    "category": "audio",
+    "description": "b 声母起音试听 ×3",
+    "version": "0.1",
+    "references": [
+      "audio_b"
+    ],
+    "status": "draft",
+    "path": "assets/media/initial_b_veee846c3ab6a9563.wav",
+    "history": [
+      "2026-12-15 Yaoyao assets/media/audio_b_veed1126fb9b42c31.wav 119–129 ms ×3，独立切片待人工校对，不用于评分。"
+    ]
+  },
+  {
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "",
+    "notes": "待校对",
+    "id": "initial_p",
+    "category": "audio",
+    "description": "p 声母起音试听 ×3",
+    "version": "0.1",
+    "references": [
+      "audio_p"
+    ],
+    "status": "draft",
+    "path": "assets/media/initial_p_v755b5637b5f3cd71.wav",
+    "history": [
+      "2026-12-15 Yaoyao assets/media/audio_p_vf2fc5fa8ec6ad3f2.wav 105–185 ms ×3，独立切片待人工校对，不用于评分。"
+    ]
+  },
+  {
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "",
+    "notes": "待校对",
+    "id": "initial_m",
+    "category": "audio",
+    "description": "m 声母起音试听 ×3",
+    "version": "0.1",
+    "references": [
+      "audio_m"
+    ],
+    "status": "draft",
+    "path": "assets/media/initial_m_v2a4c8e2095e832c2.wav",
+    "history": [
+      "2026-12-15 Yaoyao assets/media/audio_m_v1b75bd71d5ef0a11.wav 112–134 ms ×3，独立切片待人工校对，不用于评分。"
+    ]
+  },
+  {
+    "style_version": "0.1",
+    "character_version": "",
+    "master": "",
+    "notes": "待校对",
+    "id": "initial_f",
+    "category": "audio",
+    "description": "f 声母起音试听 ×3",
+    "version": "0.1",
+    "references": [
+      "audio_f"
+    ],
+    "status": "draft",
+    "path": "assets/media/initial_f_v764e6b95943489f0.wav",
+    "history": [
+      "2026-12-15 Yaoyao assets/media/audio_f_ve8fef8fecdfdf5fc.wav 93–151 ms ×3，独立切片待人工校对，不用于评分。"
+    ]
+  },
+  {
+    "id": "call_b",
+    "path": "assets/media/call_b_v97288575d419efac.wav",
+    "description": "bō 教学呼读音，带元音",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "category": "audio",
+    "references": [],
+    "status": "draft",
+    "history": [
+      "2026-12-15 Yaoyao C 组，呼读音，待校对"
+    ],
+    "notes": "仅听读，不能替代声母本音",
+    "master": ""
+  },
+  {
+    "id": "call_p",
+    "path": "assets/media/call_p_v6f0e05b94f2e9fc1.wav",
+    "description": "pō 教学呼读音，带元音",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "category": "audio",
+    "references": [],
+    "status": "draft",
+    "history": [
+      "2026-12-15 Yaoyao C 组，呼读音，待校对"
+    ],
+    "notes": "仅听读，不能替代声母本音",
+    "master": ""
+  },
+  {
+    "id": "call_m",
+    "path": "assets/media/call_m_vcfda58bd6855f173.wav",
+    "description": "mō 教学呼读音，带元音",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "category": "audio",
+    "references": [],
+    "status": "draft",
+    "history": [
+      "2026-12-15 Yaoyao C 组，呼读音，待校对"
+    ],
+    "notes": "仅听读，不能替代声母本音",
+    "master": ""
+  },
+  {
+    "id": "call_f",
+    "path": "assets/media/call_f_v159925ac3ff03c78.wav",
+    "description": "fó 教学呼读音，带元音",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "category": "audio",
+    "references": [],
+    "status": "draft",
+    "history": [
+      "2026-12-15 Yaoyao C 组，呼读音，待校对"
+    ],
+    "notes": "仅听读，不能替代声母本音",
+    "master": ""
+  },
+  {
+    "id": "audio_d",
+    "category": "audio",
+    "description": "dī audio_d",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "d/t 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_d_vd7aa025673f39e77.wav",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "26cb7e81-bed5-4182-a05e-5c9979af0e2a Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_d",
+    "category": "audio",
+    "description": "dī slow_d",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "d/t 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_d_v1fbf804701ce3b3b.wav",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "b82407ba-9629-4a18-8265-9903ba56ca72 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_drop",
+    "category": "audio",
+    "description": "dī audio_drop",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "d/t 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_drop_vd7aa025673f39e77.wav",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "26cb7e81-bed5-4182-a05e-5c9979af0e2a Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_drop",
+    "category": "audio",
+    "description": "dī slow_drop",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "d/t 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_drop_v1fbf804701ce3b3b.wav",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "b82407ba-9629-4a18-8265-9903ba56ca72 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_drop",
+    "category": "illustration",
+    "description": "One suspended teardrop-shaped bead of clear water about to touch a tiny ripple. Cool blue rim, bright glint. Make the single large droplet dominant, no faucet, rain or vessel.",
+    "version": "STYLE-01 / 05B-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_drop/75edfe1a01f7ab8a328baa6cc2a381570d20489117d9a97c9a51946008644fc1.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 35700a36-19d9-4475-acfb-3bfdcb4e593f.png",
+    "status": "approved",
+    "path": "assets/media/art_drop_v6089fd6e01708e78.webp",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:21.721Z approved assets/media/art_drop.webp → assets/media/art_drop_v6089fd6e01708e78.webp archive/art_drop/75edfe1a01f7ab8a328baa6cc2a381570d20489117d9a97c9a51946008644fc1.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 35700a36-19d9-4475-acfb-3bfdcb4e593f.png"
+    ]
+  },
+  {
+    "id": "audio_t",
+    "category": "audio",
+    "description": "tī audio_t",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "d/t 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_t_v8b73a4d507f0fe7f.wav",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "d665852c-44d4-430e-bff8-00ee02ba9c6d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_t",
+    "category": "audio",
+    "description": "tī slow_t",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "d/t 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_t_v49c39d697066dd86.wav",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "e85dd7b0-6994-4f1b-a787-1ec2fbe93a9f Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_kick",
+    "category": "audio",
+    "description": "tī audio_kick",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "d/t 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_kick_v8b73a4d507f0fe7f.wav",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "d665852c-44d4-430e-bff8-00ee02ba9c6d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_kick",
+    "category": "audio",
+    "description": "tī slow_kick",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "d/t 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_kick_v49c39d697066dd86.wav",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "e85dd7b0-6994-4f1b-a787-1ec2fbe93a9f Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_kick",
+    "category": "illustration",
+    "description": "A full side view of a girl with a short dark bob in a sage shirt, loose trousers and sneakers kicking a small ochre football. One foot planted, other leg extended with toe touching the ball. Arms balancing. Show the instant of contact.",
+    "version": "STYLE-01 / 05B-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_kick/1ea59feefde615b9738b499af450eaa9cdf536c487fd475f5028a9fbfb1f5dc4.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 8fb4dbfd-9a8a-40d7-aacd-035bd98caeea.png",
+    "status": "approved",
+    "path": "assets/media/art_kick_ve64c14f741c53d78.webp",
+    "history": [
+      "2026-12-15 d/t 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:22.019Z approved assets/media/art_kick.webp → assets/media/art_kick_ve64c14f741c53d78.webp archive/art_kick/1ea59feefde615b9738b499af450eaa9cdf536c487fd475f5028a9fbfb1f5dc4.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 8fb4dbfd-9a8a-40d7-aacd-035bd98caeea.png"
+    ]
+  },
+  {
+    "id": "art_mud",
+    "category": "illustration",
+    "description": "A small mound of wet brown mud with a glossy shallow puddle and a clear boot print pressed into its soft surface. Thick sticky edges, no boot, rock or plant.",
+    "version": "STYLE-01 / 05B-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_mud/e51619740ea48389670a757ce13ee6227f1c7ba58d2b071a88bca6ca89199295.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 c91eae46-655c-49fa-8752-125f8fca9511.png",
+    "status": "approved",
+    "path": "assets/media/art_mud_v0566b13f4f3f2d75.webp",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:22.844Z approved assets/media/art_mud.webp → assets/media/art_mud_v0566b13f4f3f2d75.webp archive/art_mud/e51619740ea48389670a757ce13ee6227f1c7ba58d2b071a88bca6ca89199295.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 c91eae46-655c-49fa-8752-125f8fca9511.png"
+    ]
+  },
+  {
+    "id": "audio_n",
+    "category": "audio",
+    "description": "ní audio_n",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "n/l 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_n_v22204e81f9ebafdf.wav",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "4b5a9f08-6d7b-4ac7-88ba-bb69efc4ad8d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_n",
+    "category": "audio",
+    "description": "ní slow_n",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "n/l 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_n_v3689143bd6831461.wav",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "fadd500a-0898-4765-8e49-0cd939ea2be1 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_mud",
+    "category": "audio",
+    "description": "ní audio_mud",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "n/l 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_mud_v22204e81f9ebafdf.wav",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "4b5a9f08-6d7b-4ac7-88ba-bb69efc4ad8d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_mud",
+    "category": "audio",
+    "description": "ní slow_mud",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "n/l 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_mud_v3689143bd6831461.wav",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "fadd500a-0898-4765-8e49-0cd939ea2be1 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_pear",
+    "category": "illustration",
+    "description": "One whole ripe yellow-green pear, narrow neck and generous rounded base, fine russet speckles, short curved brown stem and one leaf. Distinct pear shape, not an apple.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_pear/cb552209f8b15441964639d024640bda62970fafe574ab7171401060e000cea8.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 afaa2305-87ee-4455-a676-739bb5d71877.png",
+    "status": "approved",
+    "path": "assets/media/art_pear_v16e2ca4935d44c56.webp",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:22.476Z approved assets/media/art_pear.webp → assets/media/art_pear_v16e2ca4935d44c56.webp archive/art_pear/cb552209f8b15441964639d024640bda62970fafe574ab7171401060e000cea8.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 afaa2305-87ee-4455-a676-739bb5d71877.png"
+    ]
+  },
+  {
+    "id": "audio_l",
+    "category": "audio",
+    "description": "lí audio_l",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "n/l 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_l_v7e3975a7c8b08a28.wav",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "675aae0d-1c63-4d17-ab33-e89d46ab549a Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_l",
+    "category": "audio",
+    "description": "lí slow_l",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "n/l 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_l_v1589cfb23c39d337.wav",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "eda31f11-63d7-4f59-a1ab-286ad72bd724 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_pear",
+    "category": "audio",
+    "description": "lí audio_pear",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "n/l 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_pear_v7e3975a7c8b08a28.wav",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "675aae0d-1c63-4d17-ab33-e89d46ab549a Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_pear",
+    "category": "audio",
+    "description": "lí slow_pear",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "n/l 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_pear_v1589cfb23c39d337.wav",
+    "history": [
+      "2026-12-15 n/l 试作",
+      "eda31f11-63d7-4f59-a1ab-286ad72bd724 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_mushroom",
+    "category": "illustration",
+    "description": "One edible shiitake mushroom with a broad chestnut cap, pale subtle cracks and stout ivory stem. Slightly tilted to show cream gills. No grass, red cap or white spots.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_mushroom/643f37ffda6188996c417c1a80e57ac91ea488b43fee9ff8f8ca876098827f11.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 69f6645a-6db2-4b24-9a35-fdd4084200eb.png",
+    "status": "approved",
+    "path": "assets/media/art_mushroom_ve8cc03f5cb91c99b.webp",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:21.944Z approved assets/media/art_mushroom.webp → assets/media/art_mushroom_ve8cc03f5cb91c99b.webp archive/art_mushroom/643f37ffda6188996c417c1a80e57ac91ea488b43fee9ff8f8ca876098827f11.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 69f6645a-6db2-4b24-9a35-fdd4084200eb.png"
+    ]
+  },
+  {
+    "id": "audio_g",
+    "category": "audio",
+    "description": "gū audio_g",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_g_v1e0d696516b6d639.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "2758786d-31ee-4d3c-b49e-522e47c156da Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_g",
+    "category": "audio",
+    "description": "gū slow_g",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_g_v091a317988f20332.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "6770a333-4993-44ea-b025-b32e993b2907 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_mushroom",
+    "category": "audio",
+    "description": "gū audio_mushroom",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_mushroom_v1e0d696516b6d639.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "2758786d-31ee-4d3c-b49e-522e47c156da Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_mushroom",
+    "category": "audio",
+    "description": "gū slow_mushroom",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_mushroom_v091a317988f20332.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "6770a333-4993-44ea-b025-b32e993b2907 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_cry",
+    "category": "illustration",
+    "description": "A close view of a child with dark bobbed hair in a sage shirt crying gently, brows raised at the center, downturned mouth, two clear tears running down the cheeks. Keep the entire head and shoulders visible.",
+    "version": "STYLE-01 / 05B-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_cry/77e86be5c6fc1710980dc471313e251090f82e74f63f481d28f5329314b2a141.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 e1e07a1d-a2e8-4c0a-b06b-0458e9314ae7.png",
+    "status": "approved",
+    "path": "assets/media/art_cry_v3de1b4ec76f03d36.webp",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:23.152Z approved assets/media/art_cry.webp → assets/media/art_cry_v3de1b4ec76f03d36.webp archive/art_cry/77e86be5c6fc1710980dc471313e251090f82e74f63f481d28f5329314b2a141.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 e1e07a1d-a2e8-4c0a-b06b-0458e9314ae7.png"
+    ]
+  },
+  {
+    "id": "audio_k",
+    "category": "audio",
+    "description": "kū audio_k",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_k_v87b4da89eab2ea8e.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "a0c17003-e317-4d9f-a730-fe246f49edbc Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_k",
+    "category": "audio",
+    "description": "kū slow_k",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_k_vfbf7f0549bab0dae.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "252a1393-1a19-4fd4-89bd-8d7ae7c5395e Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_cry",
+    "category": "audio",
+    "description": "kū audio_cry",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_cry_v87b4da89eab2ea8e.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "a0c17003-e317-4d9f-a730-fe246f49edbc Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_cry",
+    "category": "audio",
+    "description": "kū slow_cry",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_cry_vfbf7f0549bab0dae.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "252a1393-1a19-4fd4-89bd-8d7ae7c5395e Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_exhale",
+    "category": "illustration",
+    "description": "A person exhaling. Right-facing side profile of a young adult with short brown hair and a sage crewneck, head and shoulders only. Lips gently rounded. One small pale teal airflow arrow starts just outside the lips and points RIGHT away from the mouth. Closed relaxed eyes. No text, no wind scenery.",
+    "version": "STYLE-01 / 05B-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_exhale/299cccd22ee86dfd412fe2e558f594b9452c4dc0b701a0ef755b77fb84d5290a.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 1c6a0d95-f50c-4273-a5ca-313aac23d255.png",
+    "status": "approved",
+    "path": "assets/media/art_exhale_ve906c1a9697b085c.webp",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:21.562Z approved assets/media/art_exhale.webp → assets/media/art_exhale_ve906c1a9697b085c.webp archive/art_exhale/299cccd22ee86dfd412fe2e558f594b9452c4dc0b701a0ef755b77fb84d5290a.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 1c6a0d95-f50c-4273-a5ca-313aac23d255.png"
+    ]
+  },
+  {
+    "id": "audio_h",
+    "category": "audio",
+    "description": "hū audio_h",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_h_v266f82b2da060289.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "771241c9-b8ca-492e-966a-508a151f2ec1 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_h",
+    "category": "audio",
+    "description": "hū slow_h",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_h_v3b3dee4a8455e499.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "4ef5a08e-05cf-461f-96b9-264a18885564 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_exhale",
+    "category": "audio",
+    "description": "hū audio_exhale",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_exhale_v266f82b2da060289.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "771241c9-b8ca-492e-966a-508a151f2ec1 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_exhale",
+    "category": "audio",
+    "description": "hū slow_exhale",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "g/k/h 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_exhale_v3b3dee4a8455e499.wav",
+    "history": [
+      "2026-12-15 g/k/h 试作",
+      "4ef5a08e-05cf-461f-96b9-264a18885564 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_chicken",
+    "category": "illustration",
+    "description": "One full-grown domestic hen in side view, cinnamon feathers, small red comb and wattle, folded wings, raised tail and two visible yellow feet. No eggs or chicks.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_chicken/b8e5a006e21863b561e197fc4b681b30b702d8682640e8836a163ded083adec6.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 93d38dfa-5f41-41c1-86c5-00bddc0ef0fb.png",
+    "status": "approved",
+    "path": "assets/media/art_chicken_v3cd3c28a663c908e.webp",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:22.167Z approved assets/media/art_chicken.webp → assets/media/art_chicken_v3cd3c28a663c908e.webp archive/art_chicken/b8e5a006e21863b561e197fc4b681b30b702d8682640e8836a163ded083adec6.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 93d38dfa-5f41-41c1-86c5-00bddc0ef0fb.png"
+    ]
+  },
+  {
+    "id": "audio_j",
+    "category": "audio",
+    "description": "jī audio_j",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_j_vf29f31763751573e.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "6c42eba5-f651-45d7-b1d3-f064fa68222e Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_j",
+    "category": "audio",
+    "description": "jī slow_j",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_j_veea9ab7c6328a94a.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "24d67ebd-fd93-41ce-a94c-d545a0d04154 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_chicken",
+    "category": "audio",
+    "description": "jī audio_chicken",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_chicken_vf29f31763751573e.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "6c42eba5-f651-45d7-b1d3-f064fa68222e Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_chicken",
+    "category": "audio",
+    "description": "jī slow_chicken",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_chicken_veea9ab7c6328a94a.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "24d67ebd-fd93-41ce-a94c-d545a0d04154 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_seven",
+    "category": "illustration",
+    "description": "七 · なな",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "placeholder",
+    "path": "assets/media/art_seven.webp",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "2026-12-15 可替换程序示意图，未审"
+    ]
+  },
+  {
+    "id": "audio_q",
+    "category": "audio",
+    "description": "qī audio_q",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_q_veec77c32b7ad4644.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "0033819f-7aec-4e55-8502-3b1171ac6fbb Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_q",
+    "category": "audio",
+    "description": "qī slow_q",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_q_v5156042cb2476dff.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "c1291d01-5858-4dff-9b9f-81785085c482 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_seven",
+    "category": "audio",
+    "description": "qī audio_seven",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_seven_veec77c32b7ad4644.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "0033819f-7aec-4e55-8502-3b1171ac6fbb Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_seven",
+    "category": "audio",
+    "description": "qī slow_seven",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_seven_v5156042cb2476dff.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "c1291d01-5858-4dff-9b9f-81785085c482 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_inhale",
+    "category": "illustration",
+    "description": "A person inhaling. Right-facing side profile of a young adult with short brown hair and a sage crewneck, head and shoulders only. Lips gently closed. One small pale teal airflow arrow starts in open air to the right and points LEFT toward the nostrils, arrowhead just outside the nose. Closed relaxed eyes. No text, no wind scenery.",
+    "version": "STYLE-01 / 05B-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_inhale/c39ccb9602584fccf03be509483dd8ed2fe36834c113a32fe1210750a62c1560.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 98f40aa1-1d34-428f-98a5-d65bab6f8913.png",
+    "status": "approved",
+    "path": "assets/media/art_inhale_v3a7bc9fba3dc0492.webp",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:22.244Z approved assets/media/art_inhale.webp → assets/media/art_inhale_v3a7bc9fba3dc0492.webp archive/art_inhale/c39ccb9602584fccf03be509483dd8ed2fe36834c113a32fe1210750a62c1560.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 98f40aa1-1d34-428f-98a5-d65bab6f8913.png"
+    ]
+  },
+  {
+    "id": "audio_x",
+    "category": "audio",
+    "description": "xī audio_x",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_x_v58ca88bdcc82fcb5.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "94ae8669-5fbc-4a99-aa65-500e7faf57af Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_x",
+    "category": "audio",
+    "description": "xī slow_x",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_x_ve87661ea780a81ac.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "2dde0520-371b-48a6-9414-3e8177662172 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_inhale",
+    "category": "audio",
+    "description": "xī audio_inhale",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_inhale_v58ca88bdcc82fcb5.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "94ae8669-5fbc-4a99-aa65-500e7faf57af Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_inhale",
+    "category": "audio",
+    "description": "xī slow_inhale",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "palatal 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_inhale_ve87661ea780a81ac.wav",
+    "history": [
+      "2026-12-15 palatal 试作",
+      "2dde0520-371b-48a6-9414-3e8177662172 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_early",
+    "category": "illustration",
+    "description": "An early morning vignette. A small golden sun just rising above the horizon, its lower half hidden behind low misty sage hills, a tiny waking songbird perched on a twig. Cool dew, pale yellow dawn, no red sunset or clock.",
+    "version": "STYLE-01 / 05B-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_early/c4e9ac3ce9f8935b2cbc21774a19f5f94fd633e26eb32cbc80e302dbaf2690a8.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 509fdf63-340c-4ba7-99a9-258c820fb619.png",
+    "status": "approved",
+    "path": "assets/media/art_early_v5f3eda8206cbb89f.webp",
+    "history": [
+      "2026-12-15 dental 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:21.871Z approved assets/media/art_early.webp → assets/media/art_early_v5f3eda8206cbb89f.webp archive/art_early/c4e9ac3ce9f8935b2cbc21774a19f5f94fd633e26eb32cbc80e302dbaf2690a8.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 509fdf63-340c-4ba7-99a9-258c820fb619.png"
+    ]
+  },
+  {
+    "id": "audio_z",
+    "category": "audio",
+    "description": "zǎo audio_z",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_z_v2a6bbf704e3b5c94.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "12d33760-8678-4dd4-ac37-b92a64e1ea20 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_z",
+    "category": "audio",
+    "description": "zǎo slow_z",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_z_va27f345bd90d68f0.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "ece77ff8-675d-4972-897a-eb5826d1ca15 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_early",
+    "category": "audio",
+    "description": "zǎo audio_early",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_early_v2a6bbf704e3b5c94.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "12d33760-8678-4dd4-ac37-b92a64e1ea20 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_early",
+    "category": "audio",
+    "description": "zǎo slow_early",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_early_va27f345bd90d68f0.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "ece77ff8-675d-4972-897a-eb5826d1ca15 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_grass",
+    "category": "illustration",
+    "description": "A single low tuft of fresh meadow grass. Long narrow blades of unequal heights curving out from a small shared base. Several shades of soft spring green. No flowers or pot.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_grass/ac34c1a1d6aabb653a4740c8ca6f633faf0d7c11acb221085ebddc9e9cd49803.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 993e5660-c318-4893-953a-6f7b806af1d3.png",
+    "status": "approved",
+    "path": "assets/media/art_grass_v87dd327fd5d91def.webp",
+    "history": [
+      "2026-12-15 dental 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:22.322Z approved assets/media/art_grass.webp → assets/media/art_grass_v87dd327fd5d91def.webp archive/art_grass/ac34c1a1d6aabb653a4740c8ca6f633faf0d7c11acb221085ebddc9e9cd49803.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 993e5660-c318-4893-953a-6f7b806af1d3.png"
+    ]
+  },
+  {
+    "id": "audio_c",
+    "category": "audio",
+    "description": "cǎo audio_c",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_c_v471a9816ca2b51f6.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "b0f87c40-00c2-418b-813a-f6bd8d6e219d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_c",
+    "category": "audio",
+    "description": "cǎo slow_c",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_c_v1fede76f25ae1ec7.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "6e20ca70-eff9-4362-83b9-758861d6338c Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_grass",
+    "category": "audio",
+    "description": "cǎo audio_grass",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_grass_v471a9816ca2b51f6.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "b0f87c40-00c2-418b-813a-f6bd8d6e219d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_grass",
+    "category": "audio",
+    "description": "cǎo slow_grass",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_grass_v1fede76f25ae1ec7.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "6e20ca70-eff9-4362-83b9-758861d6338c Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_three",
+    "category": "illustration",
+    "description": "三 · さん",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "placeholder",
+    "path": "assets/media/art_three.webp",
+    "history": [
+      "2026-12-15 dental 试作",
+      "2026-12-15 可替换程序示意图，未审"
+    ]
+  },
+  {
+    "id": "audio_s",
+    "category": "audio",
+    "description": "sān audio_s",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_s_v61272389f40df8b4.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "2102b4c4-25a0-4797-a565-31cedf19bfb4 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_s",
+    "category": "audio",
+    "description": "sān slow_s",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_s_ve2aaa996df23b61e.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "37891c9a-5bbb-4d59-8bb9-b0fa03868bef Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_three",
+    "category": "audio",
+    "description": "sān audio_three",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_three_v61272389f40df8b4.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "2102b4c4-25a0-4797-a565-31cedf19bfb4 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_three",
+    "category": "audio",
+    "description": "sān slow_three",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "dental 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_three_ve2aaa996df23b61e.wav",
+    "history": [
+      "2026-12-15 dental 试作",
+      "37891c9a-5bbb-4d59-8bb9-b0fa03868bef Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_pig",
+    "category": "illustration",
+    "description": "One small pink domestic pig in three-quarter view, broad round snout with two nostrils, floppy triangular ears, four short legs and curly tail. Natural proportions, no clothing.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_pig/a36c944e6372ab4edbf82abdef0884defcf67f41ef1d346d7ef2ed591b3449cf.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 f72062b3-6d74-46c0-952f-2c62be6237dd.png",
+    "status": "approved",
+    "path": "assets/media/art_pig_vb6f1d667d587f4c1.webp",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:23.379Z approved assets/media/art_pig.webp → assets/media/art_pig_vb6f1d667d587f4c1.webp archive/art_pig/a36c944e6372ab4edbf82abdef0884defcf67f41ef1d346d7ef2ed591b3449cf.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 f72062b3-6d74-46c0-952f-2c62be6237dd.png"
+    ]
+  },
+  {
+    "id": "audio_zh",
+    "category": "audio",
+    "description": "zhū audio_zh",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_zh_vf0e02ecf226f1da2.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "c0e829f9-4ca3-4a24-af84-1f6432f86322 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_zh",
+    "category": "audio",
+    "description": "zhū slow_zh",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_zh_vf0cef2edecfd61e0.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "9bbda1d2-f65e-4ee0-8b74-d5b1c756f09a Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_pig",
+    "category": "audio",
+    "description": "zhū audio_pig",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_pig_vf0e02ecf226f1da2.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "c0e829f9-4ca3-4a24-af84-1f6432f86322 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_pig",
+    "category": "audio",
+    "description": "zhū slow_pig",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_pig_vf0cef2edecfd61e0.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "9bbda1d2-f65e-4ee0-8b74-d5b1c756f09a Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_exit",
+    "category": "illustration",
+    "description": "A full-body side view of a person with a small backpack stepping OUT through an open front door onto a sunlit outdoor doorstep. Back foot still inside the shaded doorway, front foot outside beside a small grass tuft. Face and body moving away from the house.",
+    "version": "STYLE-01 / 05B-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_exit/bfb495bf9763f7ddff7c48fba7533a6557dc5c5033bfdc64b5b8d4abe250fb9c.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 e4eb632c-17a1-4bbf-9fb8-4c56dfe8f95c.png",
+    "status": "approved",
+    "path": "assets/media/art_exit_vafe2d06d978c92fc.webp",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:23.230Z approved assets/media/art_exit.webp → assets/media/art_exit_vafe2d06d978c92fc.webp archive/art_exit/bfb495bf9763f7ddff7c48fba7533a6557dc5c5033bfdc64b5b8d4abe250fb9c.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 e4eb632c-17a1-4bbf-9fb8-4c56dfe8f95c.png"
+    ]
+  },
+  {
+    "id": "audio_ch",
+    "category": "audio",
+    "description": "chū audio_ch",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_ch_vff92599d2c19a4d4.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "4685ed6c-5a26-4743-b8f8-db480ef1d18b Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_ch",
+    "category": "audio",
+    "description": "chū slow_ch",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_ch_v42033e38f10f510a.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "84eb15a9-3bef-4147-8fd0-16309dabe179 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_exit",
+    "category": "audio",
+    "description": "chū audio_exit",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_exit_vff92599d2c19a4d4.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "4685ed6c-5a26-4743-b8f8-db480ef1d18b Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_exit",
+    "category": "audio",
+    "description": "chū slow_exit",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_exit_v42033e38f10f510a.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "84eb15a9-3bef-4147-8fd0-16309dabe179 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_book",
+    "category": "illustration",
+    "description": "One closed sage-green clothbound book at a three-quarter angle, visible ivory page block and rounded spine. A single ochre ribbon bookmark. Blank cover, no writing or symbols.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_book/65225b294791a0303a3f0f0c54ed39774b2cdd091bb717367aa4162d30da4dd6.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 d8df436c-3a34-4f89-9930-c9c3a753bf18.png",
+    "status": "approved",
+    "path": "assets/media/art_book_ve1ab5a500c1e5b20.webp",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:23.073Z approved assets/media/art_book.webp → assets/media/art_book_ve1ab5a500c1e5b20.webp archive/art_book/65225b294791a0303a3f0f0c54ed39774b2cdd091bb717367aa4162d30da4dd6.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 d8df436c-3a34-4f89-9930-c9c3a753bf18.png"
+    ]
+  },
+  {
+    "id": "audio_sh",
+    "category": "audio",
+    "description": "shū audio_sh",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_sh_v1b93143789281ac1.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "0aabf29b-e168-46ed-8931-91e450c758fd Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_sh",
+    "category": "audio",
+    "description": "shū slow_sh",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_sh_v26a05b704aaf3f20.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "5d26d96c-2984-483e-9656-28418eb76ae6 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_book",
+    "category": "audio",
+    "description": "shū audio_book",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_book_v1b93143789281ac1.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "0aabf29b-e168-46ed-8931-91e450c758fd Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_book",
+    "category": "audio",
+    "description": "shū slow_book",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_book_v26a05b704aaf3f20.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "5d26d96c-2984-483e-9656-28418eb76ae6 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_hot",
+    "category": "illustration",
+    "description": "A person feeling hot on a summer day. A flushed young adult in a short sleeved linen shirt wiping sweat from the brow, holding an open folding fan. A small blazing yellow sun above. No flames, thermometer or text.",
+    "version": "STYLE-01 / 05B-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_hot/54c4a21a9b2286d68230d554e442fe445c580d227324d6fb3a20c12328d3b620.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。边缘光晕触边，主体完整。原名 a5b19fda-0c1d-47ba-9274-634a32cb74e9.png",
+    "status": "approved",
+    "path": "assets/media/art_hot_v9fcb4bb50e8bf5c2.webp",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "2026-12-15 可替换程序示意图，未审",
+      "2026-12-17T02:49:22.396Z approved assets/media/art_hot.webp → assets/media/art_hot_v9fcb4bb50e8bf5c2.webp archive/art_hot/54c4a21a9b2286d68230d554e442fe445c580d227324d6fb3a20c12328d3b620.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。边缘光晕触边，主体完整。原名 a5b19fda-0c1d-47ba-9274-634a32cb74e9.png"
+    ]
+  },
+  {
+    "id": "audio_r",
+    "category": "audio",
+    "description": "rè audio_r",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_r_ve0d2ab24f91a06e0.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "cb3544ef-a29f-4ec2-b24c-cc63f6eac3f9 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_r",
+    "category": "audio",
+    "description": "rè slow_r",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_r_v6bab91571dac1eb2.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "7e8b1070-5cda-49ce-a126-7e3b8251106d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_hot",
+    "category": "audio",
+    "description": "rè audio_hot",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/audio_hot_ve0d2ab24f91a06e0.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "cb3544ef-a29f-4ec2-b24c-cc63f6eac3f9 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_hot",
+    "category": "audio",
+    "description": "rè slow_hot",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "retroflex 试作，待校对",
+    "status": "draft",
+    "path": "assets/media/slow_hot_v6bab91571dac1eb2.wav",
+    "history": [
+      "2026-12-15 retroflex 试作",
+      "7e8b1070-5cda-49ce-a126-7e3b8251106d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_mother",
+    "category": "illustration",
+    "description": "One mother cradling her small child in a close embrace. Mother is the central focus, her gentle face larger than the child’s, heads inclined toward each other. Compact seated pose, simple sage and ochre clothes. Show both complete figures.",
+    "version": "STYLE-01 / 05A-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_mother/7c402608cba888a9421237c133dd2be584953eed2637580e903bb893abb796e5.png",
+    "notes": "05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。",
+    "status": "approved",
+    "path": "assets/media/art_mother_va52bf97024638f25.webp",
+    "history": [
+      "2026-12-16 韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-16T14:34:57.230Z approved assets/media/art_mother.webp → assets/media/art_mother_va52bf97024638f25.webp archive/art_mother/7c402608cba888a9421237c133dd2be584953eed2637580e903bb893abb796e5.png 05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。"
+    ]
+  },
+  {
+    "id": "audio_mother",
+    "category": "audio",
+    "description": "mā audio_mother",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_mother_vf0427c4a4d747318.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "d48a4f8e-38e6-4a47-9e60-2953d0e2739a Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_mother",
+    "category": "audio",
+    "description": "mā slow_mother",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_mother_vf59ced2cb4dd8384.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "bae0e4bb-c668-4eeb-8725-eec9c6b04802 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_wave",
+    "category": "illustration",
+    "description": "One gently curling sea wave in profile with a clear crest, blue-green translucent water and a fine scalloped foam edge. No land, boat, sky or pouring vessel.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_wave/6b7dfca66cc86976376c1c1ef6479a9d839e07eb2cb2495911b806958a7a31a9.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 911ada4e-116c-4455-8ce4-64f4e7cde4f0.png",
+    "status": "approved",
+    "path": "assets/media/art_wave_vdcb312bc9ff8b27a.webp",
+    "history": [
+      "2026-12-16 韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:22.090Z approved assets/media/art_wave.webp → assets/media/art_wave_vdcb312bc9ff8b27a.webp archive/art_wave/6b7dfca66cc86976376c1c1ef6479a9d839e07eb2cb2495911b806958a7a31a9.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 911ada4e-116c-4455-8ce4-64f4e7cde4f0.png"
+    ]
+  },
+  {
+    "id": "audio_wave",
+    "category": "audio",
+    "description": "bō audio_wave",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_wave_vf6358b724f2c7146.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "48a1b4a3-8b0f-438c-a9bf-a90d8d1a0255 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_wave",
+    "category": "audio",
+    "description": "bō slow_wave",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_wave_v85e0ce15d2650294.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "17685794-d925-4a22-88b8-a6c8a59b0c37 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_river",
+    "category": "illustration",
+    "description": "A winding blue freshwater river narrowing in the distance between two grassy banks with small smooth stones. Clear S bend, gentle flow. Isolated landscape vignette with no rectangular background or sea waves.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_river/b824e4cfee149b7269eef31aa490cf94baf1829e27d4d6a12c4c619e4f97a368.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 1ef8108c-3200-426d-8394-1bafac1a01eb.png",
+    "status": "approved",
+    "path": "assets/media/art_river_v88919cc5dda9f31c.webp",
+    "history": [
+      "2026-12-16 韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:21.643Z approved assets/media/art_river.webp → assets/media/art_river_v88919cc5dda9f31c.webp archive/art_river/b824e4cfee149b7269eef31aa490cf94baf1829e27d4d6a12c4c619e4f97a368.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 1ef8108c-3200-426d-8394-1bafac1a01eb.png"
+    ]
+  },
+  {
+    "id": "audio_river",
+    "category": "audio",
+    "description": "hé audio_river",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_river_v2092c3f9f20345f9.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "50326493-1154-4a51-aff4-e35466ec0d0e Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_river",
+    "category": "audio",
+    "description": "hé slow_river",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_river_v294ddd43d7b80a5e.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "1eb04e1d-2d88-43c6-a556-ab252949b078 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_rice",
+    "category": "audio",
+    "description": "mǐ audio_rice",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_rice_v2bf6adfd1b032eb2.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "7ad96b58-d1af-460c-835e-f1a898823eee Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_rice",
+    "category": "audio",
+    "description": "mǐ slow_rice",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_rice_v17d09c57746be09e.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "6488e35d-c301-4118-acc0-febeaf433b37 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_fish",
+    "category": "illustration",
+    "description": "One orange goldfish in side view with a clearly shaped body, small natural eye, delicate dorsal fin and gently fanned forked tail. No bubbles, water or tank.",
+    "version": "STYLE-01 / 05A-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_fish/562eb3cc2d2badb32786864ff3483d6873f8e9ca57962a28c9f9d7a8f079168f.png",
+    "notes": "05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。",
+    "status": "approved",
+    "path": "assets/media/art_fish_v22db1ce5c657be33.webp",
+    "history": [
+      "2026-12-16 韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-16T14:34:57.160Z approved assets/media/art_fish.webp → assets/media/art_fish_v22db1ce5c657be33.webp archive/art_fish/562eb3cc2d2badb32786864ff3483d6873f8e9ca57962a28c9f9d7a8f079168f.png 05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。"
+    ]
+  },
+  {
+    "id": "audio_fish",
+    "category": "audio",
+    "description": "yú audio_fish",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_fish_v0630795d0be81008.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "8fa85a2b-4e86-4c10-b79f-b1dd7dfb6362 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_fish",
+    "category": "audio",
+    "description": "yú slow_fish",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_fish_v0cdd17c75d5df8c9.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "5f9e2903-d0d0-4c39-8c47-98cd89300a4f Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_love",
+    "category": "audio",
+    "description": "ài audio_love",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_love_v4c9ad5b76a77c735.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "a779f263-0661-4731-9728-f4c04b14017d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_love",
+    "category": "audio",
+    "description": "ài slow_love",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_love_v882a19381d7950ab.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "acd1f13a-d6d5-4875-bb87-c5584e3f5e54 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_cup",
+    "category": "audio",
+    "description": "bēi audio_cup",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_cup_vf95e3e0c6aa96331.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "635184bc-30cc-4d54-9fc5-05e576b12316 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_cup",
+    "category": "audio",
+    "description": "bēi slow_cup",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_cup_v74bc05c1676421a9.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "73826054-53f7-4b29-b614-b382af8202de Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_water",
+    "category": "audio",
+    "description": "shuǐ audio_water",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_water_vdf6c0207d249b7c3.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "421d1419-bf2c-430e-ad04-2debffbbdb2a Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_water",
+    "category": "audio",
+    "description": "shuǐ slow_water",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_water_va248c01a54acb8c0.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "760948db-64ae-4b6f-84f2-58fe17d6c42b Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_dog",
+    "category": "illustration",
+    "description": "One alert golden retriever puppy sitting upright on its haunches, long floppy ears, open eyes, black nose, forepaws planted and curved tail. Show the whole puppy. No collar or props.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_dog/2b5bd4c4516b0b18f447a4aaf17a4e1e9fca3f0d85555ff9d4fad4540c805166.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 d05c1545-0812-4360-a433-455ff91ffe0e.png",
+    "status": "approved",
+    "path": "assets/media/art_dog_v50605c0d0e009744.webp",
+    "history": [
+      "2026-12-16 韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:22.986Z approved assets/media/art_dog.webp → assets/media/art_dog_v50605c0d0e009744.webp archive/art_dog/2b5bd4c4516b0b18f447a4aaf17a4e1e9fca3f0d85555ff9d4fad4540c805166.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 d05c1545-0812-4360-a433-455ff91ffe0e.png"
+    ]
+  },
+  {
+    "id": "audio_dog",
+    "category": "audio",
+    "description": "gǒu audio_dog",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_dog_v0b774c33ed74915c.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "17472075-ba53-49a7-abcd-43fa6666e93e Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_dog",
+    "category": "audio",
+    "description": "gǒu slow_dog",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_dog_vd76daa7ebba6dfce.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "44e50097-d1da-4c9a-98db-d96bb629a12f Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_cow",
+    "category": "illustration",
+    "description": "One sturdy black-and-cream dairy cow standing in a gentle three-quarter side view. Soft charcoal patches, broad pink muzzle, natural ears, four hooves and tail visible. No barn, grass or accessories.",
+    "version": "STYLE-01 / 05A-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_cow/873d85614edb1761bc4bae5a0103897fcc25e41484818a610783c7b755a00ace.png",
+    "notes": "05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。",
+    "status": "approved",
+    "path": "assets/media/art_cow_vffc1cb61320e2b5b.webp",
+    "history": [
+      "2026-12-16 韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-16T14:34:57.196Z approved assets/media/art_cow.webp → assets/media/art_cow_vffc1cb61320e2b5b.webp archive/art_cow/873d85614edb1761bc4bae5a0103897fcc25e41484818a610783c7b755a00ace.png 05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。"
+    ]
+  },
+  {
+    "id": "audio_cow",
+    "category": "audio",
+    "description": "niú audio_cow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_cow_v4fac935c5bd56dd5.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "01bce88f-69ad-47e8-aaae-b97d5a0c6531 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_cow",
+    "category": "audio",
+    "description": "niú slow_cow",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_cow_v358dd92670658d37.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "40f1bbd3-af14-441f-bc60-bb3360e8ecdd Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_shoe",
+    "category": "illustration",
+    "description": "One matching pair of low-top dusty-blue lace-up sneakers, ivory rubber soles, one slightly ahead of the other. Both complete, no logos, feet or box.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_shoe/ed2d488a04be705bfe3b298bd336cdf2c77b29f6a668f1b9f4d83018e581660c.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 b54054ea-46c5-4d96-b6df-cbe7af1d3127.png",
+    "status": "approved",
+    "path": "assets/media/art_shoe_v3a419a34d3920d0f.webp",
+    "history": [
+      "2026-12-16 韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:22.620Z approved assets/media/art_shoe.webp → assets/media/art_shoe_v3a419a34d3920d0f.webp archive/art_shoe/ed2d488a04be705bfe3b298bd336cdf2c77b29f6a668f1b9f4d83018e581660c.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 b54054ea-46c5-4d96-b6df-cbe7af1d3127.png"
+    ]
+  },
+  {
+    "id": "audio_shoe",
+    "category": "audio",
+    "description": "xié audio_shoe",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_shoe_vef8d79c9f9feef55.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "f3f7895e-d2d6-493b-8dfe-80b1c979d317 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_shoe",
+    "category": "audio",
+    "description": "xié slow_shoe",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_shoe_vaec65c2eb4496da8.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "8913fdaa-58de-40c9-9fae-092977b25783 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_moon",
+    "category": "illustration",
+    "description": "A single slender crescent moon, softly textured warm ochre with two distinct tips and a clearly open inner curve. No face, stars, clouds, sky rectangle or glow.",
+    "version": "STYLE-01 / 05A-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_moon/6c220cfe1dab3a4a5fd412c51e9e7876149e1b6f6ad666e55a259faadaeb6369.png",
+    "notes": "05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。",
+    "status": "approved",
+    "path": "assets/media/art_moon_v1f503e9c97c599b4.webp",
+    "history": [
+      "2026-12-16 韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-16T14:34:57.087Z approved assets/media/art_moon.webp → assets/media/art_moon_v1f503e9c97c599b4.webp archive/art_moon/6c220cfe1dab3a4a5fd412c51e9e7876149e1b6f6ad666e55a259faadaeb6369.png 05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。"
+    ]
+  },
+  {
+    "id": "audio_moon",
+    "category": "audio",
+    "description": "yuè audio_moon",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_moon_v970d152e25f02b47.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "c38d0c5e-1fad-409e-9c50-0a4ca5b2459a Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_moon",
+    "category": "audio",
+    "description": "yuè slow_moon",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_moon_v47e939aa0a509874.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "0934434c-b19a-4f27-be85-18a9c46aed01 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_ear",
+    "category": "illustration",
+    "description": "One anatomically natural human outer ear seen from the side, clear rounded helix, inner folds and soft earlobe. Gentle warm skin tones, a little hair at the edge, non-medical, no earring or labels.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_ear/a6b0e203e20b6bebcc34559cd99420ac7a5e806739eef533f52151b20d8f2e83.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 bb0fd0aa-b7c4-49b8-b2f6-7eb7960be4b5.png",
+    "status": "approved",
+    "path": "assets/media/art_ear_veb13a6917f9eae82.webp",
+    "history": [
+      "2026-12-16 韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:22.696Z approved assets/media/art_ear.webp → assets/media/art_ear_veb13a6917f9eae82.webp archive/art_ear/a6b0e203e20b6bebcc34559cd99420ac7a5e806739eef533f52151b20d8f2e83.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 bb0fd0aa-b7c4-49b8-b2f6-7eb7960be4b5.png"
+    ]
+  },
+  {
+    "id": "audio_ear",
+    "category": "audio",
+    "description": "ěr audio_ear",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_ear_v0ad62bd6a00f6e24.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "f7ff75cb-9068-4c5a-8be2-6891f0989d0e Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_ear",
+    "category": "audio",
+    "description": "ěr slow_ear",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_ear_v2688e8beaac69cbb.wav",
+    "history": [
+      "2026-12-16 韵母例词",
+      "e78b7df2-24b5-4b87-8b14-65dc57ec4d88 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_door",
+    "category": "illustration",
+    "description": "A single closed honey-colored wooden front door with a narrow matching frame and a small brass handle. Front view, full threshold visible. No wall, person, house number or signage.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_door/ceae1af4583592893140999ccd156bf1f46f2b9f108296fab3a4c9b0eb243fbe.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 4a3e63ca-3d7c-49b3-9e0f-f0f598e6a006.png",
+    "status": "approved",
+    "path": "assets/media/art_door_v51da2daf3d650039.webp",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:21.795Z approved assets/media/art_door.webp → assets/media/art_door_v51da2daf3d650039.webp archive/art_door/ceae1af4583592893140999ccd156bf1f46f2b9f108296fab3a4c9b0eb243fbe.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 4a3e63ca-3d7c-49b3-9e0f-f0f598e6a006.png"
+    ]
+  },
+  {
+    "id": "audio_door",
+    "category": "audio",
+    "description": "mén audio_door",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_door_vf14867fe071d605f.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "5dd9d102-0ff1-43a0-8a9d-07a6bdebbb49 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_door",
+    "category": "audio",
+    "description": "mén slow_door",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_door_v0d315eed911cc847.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "911ff13c-a769-4e40-9b72-7bfd1c1fb644 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_heart",
+    "category": "audio",
+    "description": "xīn audio_heart",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_heart_v2e3a1f7f6fe2aa48.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "57787b45-edf1-46a2-8276-476c0c3752a2 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_heart",
+    "category": "audio",
+    "description": "xīn slow_heart",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_heart_vf06888581cb722ee.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "11b0f6bc-e32c-4acb-9a25-c832e28ad424 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_spring",
+    "category": "illustration",
+    "description": "One short arching cherry branch with newly opening pale pink blossoms, unopened buds and fresh yellow-green leaves emerging together. A compact vignette of early spring growth. No vase, fruit, falling petals or landscape.",
+    "version": "STYLE-01 / 05A-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_spring/b3ae99d62b4da66f77464e8ca2d8a53c1d28cc1c253d35dcb4b2f79579b6acf0.png",
+    "notes": "05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。",
+    "status": "approved",
+    "path": "assets/media/art_spring_v28dafde77b47b4e1.webp",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-16T14:34:57.124Z approved assets/media/art_spring.webp → assets/media/art_spring_v28dafde77b47b4e1.webp archive/art_spring/b3ae99d62b4da66f77464e8ca2d8a53c1d28cc1c253d35dcb4b2f79579b6acf0.png 05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。"
+    ]
+  },
+  {
+    "id": "audio_spring",
+    "category": "audio",
+    "description": "chūn audio_spring",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_spring_v442a162e14d22528.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "4ce1b8d5-db6c-4fe3-b751-f655dcad755c Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_spring",
+    "category": "audio",
+    "description": "chūn slow_spring",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_spring_v091f13f56b048bcc.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "33dbb638-bac9-4dea-afc1-818d1c5951bc Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_cloud",
+    "category": "illustration",
+    "description": "One broad white cumulus cloud with a gently scalloped top and a soft flat underside. Use pale blue-grey watercolor modelling and an understated tinted edge so the cloud reads on ivory. No sky or rain.",
+    "version": "STYLE-01 / 05A-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_cloud/b48279a773d7d15a87b5b28098104bc3c32c9d8c4121f61b9c1b2f88ccff4d30.png",
+    "notes": "05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。",
+    "status": "approved",
+    "path": "assets/media/art_cloud_v30186db292f08329.webp",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-16T14:34:57.300Z approved assets/media/art_cloud.webp → assets/media/art_cloud_v30186db292f08329.webp archive/art_cloud/b48279a773d7d15a87b5b28098104bc3c32c9d8c4121f61b9c1b2f88ccff4d30.png 05A 用户要求替换。已逐张核对词义、画风、透明底和 Flutter 词卡截图，主体完整，近边处无截断。"
+    ]
+  },
+  {
+    "id": "audio_cloud",
+    "category": "audio",
+    "description": "yún audio_cloud",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_cloud_v8456530b409ab898.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "618d1669-e353-416f-acdc-b15ecd3a7360 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_cloud",
+    "category": "audio",
+    "description": "yún slow_cloud",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_cloud_v709bf2adc6813604.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "70fe6680-988f-417a-ab56-0dcb0cdc1cde Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_candy",
+    "category": "illustration",
+    "description": "A single wrapped candy with a round coral center and two clearly twisted translucent wrapper ends. Simple pale stripes, no branding or extra sweets.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_candy/edb67297c7bcc6a682dadd33789f3e18c40bb1a1ae9ed6697dd5f083a0cd2b01.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 art_candy.png",
+    "status": "approved",
+    "path": "assets/media/art_candy_v2a596310e4fdd971.webp",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:22.552Z approved assets/media/art_candy.webp → assets/media/art_candy_v2a596310e4fdd971.webp archive/art_candy/edb67297c7bcc6a682dadd33789f3e18c40bb1a1ae9ed6697dd5f083a0cd2b01.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 art_candy.png"
+    ]
+  },
+  {
+    "id": "audio_candy",
+    "category": "audio",
+    "description": "táng audio_candy",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_candy_v1ba283390aad2936.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "d88880b6-9282-461e-beea-4f71a5b3616b Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_candy",
+    "category": "audio",
+    "description": "táng slow_candy",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_candy_ve13ab6d868e4b57e.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "e6ec0a94-b317-435d-b049-5e6db114a8df Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_wind",
+    "category": "illustration",
+    "description": "A breeze shown by three loose green leaves sweeping left to right along two delicate tapering curved air strokes. Leaves turn naturally in the same gust. No arrows, face, tree, water or clouds.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_wind/0076f3937d7a1e53b4b8f451a4b2a72ff5c7b1c7677fca4f1580d4bffd1902c4.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 cae64fc8-3348-4718-9811-17257768fe68.png",
+    "status": "approved",
+    "path": "assets/media/art_wind_vbd42acf60992fd35.webp",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:22.917Z approved assets/media/art_wind.webp → assets/media/art_wind_vbd42acf60992fd35.webp archive/art_wind/0076f3937d7a1e53b4b8f451a4b2a72ff5c7b1c7677fca4f1580d4bffd1902c4.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 cae64fc8-3348-4718-9811-17257768fe68.png"
+    ]
+  },
+  {
+    "id": "audio_wind",
+    "category": "audio",
+    "description": "fēng audio_wind",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_wind_v7c19a9b3eaebdc81.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "9f0d016e-a42c-4523-bd63-acd03e237ac4 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_wind",
+    "category": "audio",
+    "description": "fēng slow_wind",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_wind_v1f94e777ba2e68df.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "726a826b-5642-4342-9f14-e13ccd1bf23d Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_ice",
+    "category": "illustration",
+    "description": "Two translucent pale-blue ice cubes with distinct squared facets, tiny trapped bubbles and a few small melting droplets at the base. No glass, snow or pouring water.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_ice/f7b55ef441656fbb4cc8879f682eb7fcc83b226f96b3897d2f0d18b785906f28.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 下載.png",
+    "status": "approved",
+    "path": "assets/media/art_ice_ve291ec5518aa6e3e.webp",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:23.450Z approved assets/media/art_ice.webp → assets/media/art_ice_ve291ec5518aa6e3e.webp archive/art_ice/f7b55ef441656fbb4cc8879f682eb7fcc83b226f96b3897d2f0d18b785906f28.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 下載.png"
+    ]
+  },
+  {
+    "id": "audio_ice",
+    "category": "audio",
+    "description": "bīng audio_ice",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_ice_vb02e5660b74c2563.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "6e80d67f-18f7-4aa0-ab7f-0d9c5db6a825 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_ice",
+    "category": "audio",
+    "description": "bīng slow_ice",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_ice_v62bf2b66d18a0219.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "6fec20bb-e6e0-4125-a924-0d45afcefb93 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "art_bell",
+    "category": "illustration",
+    "description": "A single large bronze hanging bell with a domed crown, small suspension loop, flared rim and visible clapper. Warm antique patina. No clock face, numerals, inscriptions or tower.",
+    "version": "STYLE-01 / 05C-v1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "archive/art_bell/d5773a2bfebd9ba747959ea2dae9fe2b719acfe7001886021eafd4bb7514bf37.png",
+    "notes": "05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 c094aa03-f2d8-4bba-8142-c7b5fc6927be.png",
+    "status": "approved",
+    "path": "assets/media/art_bell_vc417e6e840bdb43d.webp",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "2026-12-16 韵母例词临时图，待审",
+      "2026-12-17T02:49:22.772Z approved assets/media/art_bell.webp → assets/media/art_bell_vc417e6e840bdb43d.webp archive/art_bell/d5773a2bfebd9ba747959ea2dae9fe2b719acfe7001886021eafd4bb7514bf37.png 05B/C 用户委托接入。已核对词义、透明背景和导出构图。原名 c094aa03-f2d8-4bba-8142-c7b5fc6927be.png"
+    ]
+  },
+  {
+    "id": "audio_bell",
+    "category": "audio",
+    "description": "zhōng audio_bell",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/audio_bell_vecf4cc721c0ca28c.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "634dbff2-6e17-413c-b20a-c3f91f74a8d5 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_bell",
+    "category": "audio",
+    "description": "zhōng slow_bell",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "鼻韵母例词待审",
+    "status": "draft",
+    "path": "assets/media/slow_bell_v61dfaa65ca28f162.wav",
+    "history": [
+      "2026-12-16 鼻韵母例词",
+      "7283b70e-1111-4343-bb85-b3fa8dba0213 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "tone_ma1",
+    "category": "audio",
+    "description": "妈 Microsoft Yaoyao",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "声调示范，复用已审核样音",
+    "status": "approved",
+    "path": "assets/media/tone_ma1_vf0427c4a4d747318.wav",
+    "history": [
+      "d48a4f8e-38e6-4a47-9e60-2953d0e2739a approved f0427c4a4d747318db5165a041bfe3a0f91eb3b512e156b7526a76f2d9a459c6"
+    ]
+  },
+  {
+    "id": "tone_ma2",
+    "category": "audio",
+    "description": "麻 Microsoft Yaoyao",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "声调示范，复用已审核样音",
+    "status": "approved",
+    "path": "assets/media/tone_ma2_vb536396bfa97f07b.wav",
+    "history": [
+      "7ba41264-5471-4945-9549-4a2de57c35d1 approved b536396bfa97f07b1495cb1a089e5c6f436fbc37b0555d04bd7e87f69b8e1070"
+    ]
+  },
+  {
+    "id": "tone_ma3",
+    "category": "audio",
+    "description": "马 Microsoft Yaoyao",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "声调示范，复用已审核样音",
+    "status": "approved",
+    "path": "assets/media/tone_ma3_vea4952328eafcb8c.wav",
+    "history": [
+      "83f843eb-134f-4c9d-8fb2-ddc511ee786c approved ea4952328eafcb8c30bf535adcbda4c908d6814bf30281df00d92da8abd42c89"
+    ]
+  },
+  {
+    "id": "tone_ma4",
+    "category": "audio",
+    "description": "骂 Microsoft Yaoyao",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "声调示范，复用已审核样音",
+    "status": "approved",
+    "path": "assets/media/tone_ma4_vc7b3234741dbdc39.wav",
+    "history": [
+      "0ff1d767-8b70-478b-8c34-4995357f354a approved c7b3234741dbdc392aeb261977b7c43e00fda6532de6dcd2a261ff425cb8081c"
+    ]
+  },
+  {
+    "id": "audio_like_dog",
+    "category": "audio",
+    "description": "Wǒ xǐhuan gǒu. audio_like_dog",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "例句试听，待校阅",
+    "status": "draft",
+    "path": "assets/media/audio_like_dog_vb19b619770799aa6.wav",
+    "history": [
+      "2026-12-17 例句试听",
+      "a72b4876-1e78-4752-8331-4852f12499d4 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_like_dog",
+    "category": "audio",
+    "description": "Wǒ xǐhuan gǒu. slow_like_dog",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "例句试听，待校阅",
+    "status": "draft",
+    "path": "assets/media/slow_like_dog_v7aa963bae4d1ebe4.wav",
+    "history": [
+      "2026-12-17 例句试听",
+      "2c6dbfa5-a11d-4aac-be51-26aaba07b2a2 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_my_book",
+    "category": "audio",
+    "description": "Zhè shì wǒ de shū. audio_my_book",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "例句试听，待校阅",
+    "status": "draft",
+    "path": "assets/media/audio_my_book_v62ee27779970cdb4.wav",
+    "history": [
+      "2026-12-17 例句试听",
+      "bb52ce7c-4eb6-4e3b-866d-1f9896ffef2c Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_my_book",
+    "category": "audio",
+    "description": "Zhè shì wǒ de shū. slow_my_book",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "例句试听，待校阅",
+    "status": "draft",
+    "path": "assets/media/slow_my_book_v862e6771e4b19c1b.wav",
+    "history": [
+      "2026-12-17 例句试听",
+      "4d26abbd-8c25-4d65-93c4-221c9f05c402 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_want_candy",
+    "category": "audio",
+    "description": "Wǒ xiǎng chī táng. audio_want_candy",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "例句试听，待校阅",
+    "status": "draft",
+    "path": "assets/media/audio_want_candy_ve3ab93ec11f57d9e.wav",
+    "history": [
+      "2026-12-17 例句试听",
+      "81af4cc8-91b4-4792-b97e-d947cb471422 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_want_candy",
+    "category": "audio",
+    "description": "Wǒ xiǎng chī táng. slow_want_candy",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "例句试听，待校阅",
+    "status": "draft",
+    "path": "assets/media/slow_want_candy_v1bc452011d24bb69.wav",
+    "history": [
+      "2026-12-17 例句试听",
+      "9ea2713d-8795-4ed9-af73-91e7d5afca19 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "audio_hot_today",
+    "category": "audio",
+    "description": "Jīntiān hěn rè. audio_hot_today",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "例句试听，待校阅",
+    "status": "draft",
+    "path": "assets/media/audio_hot_today_vb0b977a50e3ee6ab.wav",
+    "history": [
+      "2026-12-17 例句试听",
+      "bc3cf27a-3e1f-4cf2-9486-3a2aeaed6413 Yaoyao preview"
+    ]
+  },
+  {
+    "id": "slow_hot_today",
+    "category": "audio",
+    "description": "Jīntiān hěn rè. slow_hot_today",
+    "version": "0.1",
+    "style_version": "0.1",
+    "character_version": "",
+    "references": [],
+    "master": "",
+    "notes": "例句试听，待校阅",
+    "status": "draft",
+    "path": "assets/media/slow_hot_today_ve64984008d7e4f95.wav",
+    "history": [
+      "2026-12-17 例句试听",
+      "6e572aca-7c7e-4e3e-85ff-31a9a7acc430 Yaoyao preview"
+    ]
+  }
+]

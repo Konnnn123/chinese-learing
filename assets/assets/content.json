@@ -1,0 +1,2293 @@
+[
+  {
+    "id": "lesson",
+    "type": "lesson",
+    "text": "音の世界",
+    "ja": "くちびるを使う音",
+    "links": [
+      "b",
+      "p",
+      "m",
+      "f"
+    ],
+    "asset": "garden",
+    "py": "",
+    "status": "draft"
+  },
+  {
+    "id": "b",
+    "type": "initial",
+    "text": "b",
+    "ja": "日本語の「バ」のように声を先に出さず、唇を開くと同時に母音へ移ります。",
+    "links": [
+      "eight"
+    ],
+    "asset": "mouth_b",
+    "py": "bā",
+    "status": "draft",
+    "audio": "audio_b",
+    "slow": "slow_b"
+  },
+  {
+    "id": "eight",
+    "type": "word",
+    "text": "八",
+    "ja": "8（はち）",
+    "links": [],
+    "asset": "art_eight",
+    "py": "bā",
+    "status": "draft",
+    "audio": "audio_eight",
+    "slow": "slow_eight",
+    "visual": {
+      "type": "procedural",
+      "template": "count",
+      "asset_id": "spot_apple",
+      "count": 8
+    }
+  },
+  {
+    "id": "p",
+    "type": "initial",
+    "text": "p",
+    "ja": "声の大きさはそのまま。唇を開いた瞬間の息に注目しましょう。",
+    "links": [
+      "lie"
+    ],
+    "asset": "mouth_p",
+    "py": "pā",
+    "status": "draft",
+    "audio": "audio_p",
+    "slow": "slow_p"
+  },
+  {
+    "id": "lie",
+    "type": "word",
+    "text": "趴",
+    "ja": "うつ伏せになる",
+    "links": [],
+    "asset": "art_lie",
+    "py": "pā",
+    "status": "draft",
+    "audio": "audio_lie",
+    "slow": "slow_lie"
+  },
+  {
+    "id": "m",
+    "type": "initial",
+    "text": "m",
+    "ja": "鼻の横に指を軽く当てて、唇を開く前の振動を感じてみましょう。",
+    "links": [
+      "cat"
+    ],
+    "asset": "mouth_m",
+    "py": "māo",
+    "status": "draft",
+    "audio": "audio_m",
+    "slow": "slow_m"
+  },
+  {
+    "id": "cat",
+    "type": "word",
+    "text": "猫",
+    "ja": "ねこ",
+    "links": [
+      "like",
+      "mao"
+    ],
+    "asset": "word_cat",
+    "py": "māo",
+    "status": "draft",
+    "audio": "audio_cat",
+    "slow": "slow_cat",
+    "visual": {
+      "type": "illustration",
+      "asset_id": "spot_cat"
+    }
+  },
+  {
+    "id": "f",
+    "type": "initial",
+    "text": "f",
+    "ja": "日本語の「ふ」と違い、両唇だけで吹きません。鏡で前歯の位置を確認しましょう。",
+    "links": [
+      "meal"
+    ],
+    "asset": "mouth_f",
+    "py": "fàn",
+    "status": "draft",
+    "audio": "audio_f",
+    "slow": "slow_f"
+  },
+  {
+    "id": "meal",
+    "type": "word",
+    "text": "饭",
+    "ja": "ごはん・食事",
+    "links": [],
+    "asset": "word_cooked_rice",
+    "py": "fàn",
+    "status": "draft",
+    "audio": "audio_meal",
+    "slow": "slow_meal",
+    "visual": {
+      "type": "illustration",
+      "asset_id": "spot_rice"
+    }
+  },
+  {
+    "id": "mao",
+    "type": "syllable",
+    "text": "māo",
+    "ja": "",
+    "links": [
+      "m",
+      "ao",
+      "tone1"
+    ],
+    "asset": "",
+    "py": "",
+    "status": "draft",
+    "tone": 1,
+    "initial": "m",
+    "final": "ao"
+  },
+  {
+    "id": "ao",
+    "type": "final",
+    "text": "ao",
+    "ja": "",
+    "links": [
+      "cat"
+    ],
+    "asset": "",
+    "py": "",
+    "status": "draft"
+  },
+  {
+    "id": "tone1",
+    "type": "tone",
+    "text": "第一声",
+    "ja": "",
+    "links": [
+      "cat"
+    ],
+    "asset": "",
+    "py": "mā",
+    "status": "draft"
+  },
+  {
+    "id": "like",
+    "type": "sentence",
+    "text": "我喜欢猫。",
+    "ja": "猫が好き。",
+    "links": [],
+    "asset": "scene_like_cat",
+    "py": "Wǒ xǐhuan māo.",
+    "status": "draft",
+    "audio": "audio_like",
+    "slow": "slow_like",
+    "visual": {
+      "type": "illustration",
+      "asset_id": "spot_cat"
+    }
+  },
+  {
+    "id": "quiz",
+    "type": "exercise",
+    "text": "この絵に合うピンインは？",
+    "ja": "",
+    "links": [
+      "eight",
+      "cat",
+      "meal"
+    ],
+    "asset": "word_cat",
+    "py": "",
+    "status": "draft",
+    "answer": "cat",
+    "visual": {
+      "type": "illustration",
+      "asset_id": "spot_cat"
+    }
+  },
+  {
+    "id": "a",
+    "type": "final",
+    "text": "a",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "mother"
+    ]
+  },
+  {
+    "id": "ba",
+    "type": "syllable",
+    "text": "bā",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "b",
+      "a",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "b",
+    "final": "a"
+  },
+  {
+    "id": "pa",
+    "type": "syllable",
+    "text": "pā",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "p",
+      "a",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "p",
+    "final": "a"
+  },
+  {
+    "id": "an",
+    "type": "final",
+    "text": "an",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "meal"
+    ]
+  },
+  {
+    "id": "tone4",
+    "type": "tone",
+    "text": "第四声",
+    "py": "mà",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "meal"
+    ]
+  },
+  {
+    "id": "fan",
+    "type": "syllable",
+    "text": "fàn",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "f",
+      "an",
+      "tone4"
+    ],
+    "tone": 4,
+    "initial": "f",
+    "final": "an"
+  },
+  {
+    "id": "tongue",
+    "type": "lesson",
+    "text": "舌尖音",
+    "py": "",
+    "ja": "舌先を使う音",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "d",
+      "t",
+      "n",
+      "l"
+    ]
+  },
+  {
+    "id": "i",
+    "type": "final",
+    "text": "i",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "rice"
+    ]
+  },
+  {
+    "id": "d",
+    "type": "initial",
+    "text": "d",
+    "py": "dī",
+    "ja": "舌先を上の歯ぐきにつけ、息を強く出さずに離します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "drop"
+    ],
+    "audio": "audio_d",
+    "slow": "slow_d"
+  },
+  {
+    "id": "di",
+    "type": "syllable",
+    "text": "dī",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "d",
+      "i",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "d",
+    "final": "i"
+  },
+  {
+    "id": "drop",
+    "type": "word",
+    "text": "滴",
+    "py": "dī",
+    "ja": "しずく",
+    "asset": "art_drop",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_drop",
+    "slow": "slow_drop"
+  },
+  {
+    "id": "t",
+    "type": "initial",
+    "text": "t",
+    "py": "tī",
+    "ja": "舌先を上の歯ぐきにつけ、強く息を出して離します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "kick"
+    ],
+    "audio": "audio_t",
+    "slow": "slow_t"
+  },
+  {
+    "id": "ti",
+    "type": "syllable",
+    "text": "tī",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "t",
+      "i",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "t",
+    "final": "i"
+  },
+  {
+    "id": "kick",
+    "type": "word",
+    "text": "踢",
+    "py": "tī",
+    "ja": "ける",
+    "asset": "art_kick",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_kick",
+    "slow": "slow_kick"
+  },
+  {
+    "id": "tone2",
+    "type": "tone",
+    "text": "第二声",
+    "ja": "",
+    "links": [
+      "fish"
+    ],
+    "asset": "",
+    "py": "má",
+    "status": "draft"
+  },
+  {
+    "id": "n",
+    "type": "initial",
+    "text": "n",
+    "py": "ní",
+    "ja": "舌先を上の歯ぐきにつけたまま、鼻から息を出して声を出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "mud"
+    ],
+    "audio": "audio_n",
+    "slow": "slow_n"
+  },
+  {
+    "id": "ni",
+    "type": "syllable",
+    "text": "ní",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "n",
+      "i",
+      "tone2"
+    ],
+    "tone": 2,
+    "initial": "n",
+    "final": "i"
+  },
+  {
+    "id": "mud",
+    "type": "word",
+    "text": "泥",
+    "py": "ní",
+    "ja": "どろ",
+    "asset": "art_mud",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_mud",
+    "slow": "slow_mud"
+  },
+  {
+    "id": "l",
+    "type": "initial",
+    "text": "l",
+    "py": "lí",
+    "ja": "舌先を上の歯ぐきにつけて、舌の横から息を出しながら声を出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "pear"
+    ],
+    "audio": "audio_l",
+    "slow": "slow_l"
+  },
+  {
+    "id": "li",
+    "type": "syllable",
+    "text": "lí",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "l",
+      "i",
+      "tone2"
+    ],
+    "tone": 2,
+    "initial": "l",
+    "final": "i"
+  },
+  {
+    "id": "pear",
+    "type": "word",
+    "text": "梨",
+    "py": "lí",
+    "ja": "なし（果物）",
+    "asset": "art_pear",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_pear",
+    "slow": "slow_pear"
+  },
+  {
+    "id": "u",
+    "type": "final",
+    "text": "u",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "book"
+    ]
+  },
+  {
+    "id": "velar",
+    "type": "lesson",
+    "text": "舌根音",
+    "py": "",
+    "ja": "舌の奥を使う音",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "g",
+      "k",
+      "h"
+    ]
+  },
+  {
+    "id": "g",
+    "type": "initial",
+    "text": "g",
+    "py": "gū",
+    "ja": "舌の奥を上あごの柔らかいところにつけて、息を強く出さずに離します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "mushroom"
+    ],
+    "audio": "audio_g",
+    "slow": "slow_g"
+  },
+  {
+    "id": "gu",
+    "type": "syllable",
+    "text": "gū",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "g",
+      "u",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "g",
+    "final": "u"
+  },
+  {
+    "id": "mushroom",
+    "type": "word",
+    "text": "菇",
+    "py": "gū",
+    "ja": "きのこ",
+    "asset": "art_mushroom",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_mushroom",
+    "slow": "slow_mushroom"
+  },
+  {
+    "id": "k",
+    "type": "initial",
+    "text": "k",
+    "py": "kū",
+    "ja": "舌の奥を上あごの柔らかいところにつけて、離すときに息を強く出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "cry"
+    ],
+    "audio": "audio_k",
+    "slow": "slow_k"
+  },
+  {
+    "id": "ku",
+    "type": "syllable",
+    "text": "kū",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "k",
+      "u",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "k",
+    "final": "u"
+  },
+  {
+    "id": "cry",
+    "type": "word",
+    "text": "哭",
+    "py": "kū",
+    "ja": "泣く",
+    "asset": "art_cry",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_cry",
+    "slow": "slow_cry"
+  },
+  {
+    "id": "h",
+    "type": "initial",
+    "text": "h",
+    "py": "hū",
+    "ja": "舌の奥を少し上げて、上あごとのすき間に息を通します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "exhale"
+    ],
+    "audio": "audio_h",
+    "slow": "slow_h"
+  },
+  {
+    "id": "hu",
+    "type": "syllable",
+    "text": "hū",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "h",
+      "u",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "h",
+    "final": "u"
+  },
+  {
+    "id": "exhale",
+    "type": "word",
+    "text": "呼",
+    "py": "hū",
+    "ja": "息を吐く",
+    "asset": "art_exhale",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_exhale",
+    "slow": "slow_exhale"
+  },
+  {
+    "id": "e",
+    "type": "final",
+    "text": "e",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "river"
+    ]
+  },
+  {
+    "id": "tone3",
+    "type": "tone",
+    "text": "第三声",
+    "ja": "",
+    "links": [
+      "water"
+    ],
+    "asset": "",
+    "py": "mǎ",
+    "status": "draft"
+  },
+  {
+    "id": "palatal",
+    "type": "lesson",
+    "text": "舌面音",
+    "py": "",
+    "ja": "舌の前のほうを使う音",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "j",
+      "q",
+      "x"
+    ]
+  },
+  {
+    "id": "j",
+    "type": "initial",
+    "text": "j",
+    "py": "jī",
+    "ja": "舌先を下の前歯の裏につけます。舌の前のほうを上あごにつけ、少し離して息をそっと出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "chicken"
+    ],
+    "audio": "audio_j",
+    "slow": "slow_j"
+  },
+  {
+    "id": "ji",
+    "type": "syllable",
+    "text": "jī",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "j",
+      "i",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "j",
+    "final": "i"
+  },
+  {
+    "id": "chicken",
+    "type": "word",
+    "text": "鸡",
+    "py": "jī",
+    "ja": "にわとり",
+    "asset": "art_chicken",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_chicken",
+    "slow": "slow_chicken"
+  },
+  {
+    "id": "q",
+    "type": "initial",
+    "text": "q",
+    "py": "qī",
+    "ja": "舌先を下の前歯の裏につけます。舌の前のほうを上あごにつけ、離すときに息を強く出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "seven"
+    ],
+    "audio": "audio_q",
+    "slow": "slow_q"
+  },
+  {
+    "id": "qi",
+    "type": "syllable",
+    "text": "qī",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "q",
+      "i",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "q",
+    "final": "i"
+  },
+  {
+    "id": "seven",
+    "type": "word",
+    "text": "七",
+    "py": "qī",
+    "ja": "なな",
+    "asset": "art_seven",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_seven",
+    "slow": "slow_seven"
+  },
+  {
+    "id": "x",
+    "type": "initial",
+    "text": "x",
+    "py": "xī",
+    "ja": "舌先を下の前歯の裏につけます。舌の前のほうを持ち上げ、上あごとのすき間に息を通します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "inhale"
+    ],
+    "audio": "audio_x",
+    "slow": "slow_x"
+  },
+  {
+    "id": "xi",
+    "type": "syllable",
+    "text": "xī",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "x",
+      "i",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "x",
+    "final": "i"
+  },
+  {
+    "id": "inhale",
+    "type": "word",
+    "text": "吸",
+    "py": "xī",
+    "ja": "息を吸う",
+    "asset": "art_inhale",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_inhale",
+    "slow": "slow_inhale"
+  },
+  {
+    "id": "dental",
+    "type": "lesson",
+    "text": "舌尖前音",
+    "py": "",
+    "ja": "前歯の裏で作る音",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "z",
+      "c",
+      "s"
+    ]
+  },
+  {
+    "id": "z",
+    "type": "initial",
+    "text": "z",
+    "py": "zǎo",
+    "ja": "舌先を上の前歯の裏につけます。少し離して、すき間から息をそっと出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "early"
+    ],
+    "audio": "audio_z",
+    "slow": "slow_z"
+  },
+  {
+    "id": "zao",
+    "type": "syllable",
+    "text": "zǎo",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "z",
+      "ao",
+      "tone3"
+    ],
+    "tone": 3,
+    "initial": "z",
+    "final": "ao"
+  },
+  {
+    "id": "early",
+    "type": "word",
+    "text": "早",
+    "py": "zǎo",
+    "ja": "早い（時間）",
+    "asset": "art_early",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_early",
+    "slow": "slow_early"
+  },
+  {
+    "id": "c",
+    "type": "initial",
+    "text": "c",
+    "py": "cǎo",
+    "ja": "舌先を上の前歯の裏につけます。少し離して、すき間から息を強く出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "grass"
+    ],
+    "audio": "audio_c",
+    "slow": "slow_c"
+  },
+  {
+    "id": "cao",
+    "type": "syllable",
+    "text": "cǎo",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "c",
+      "ao",
+      "tone3"
+    ],
+    "tone": 3,
+    "initial": "c",
+    "final": "ao"
+  },
+  {
+    "id": "grass",
+    "type": "word",
+    "text": "草",
+    "py": "cǎo",
+    "ja": "くさ",
+    "asset": "art_grass",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_grass",
+    "slow": "slow_grass"
+  },
+  {
+    "id": "s",
+    "type": "initial",
+    "text": "s",
+    "py": "sān",
+    "ja": "舌先を上の前歯の裏に近づけ、細いすき間から息を出し続けます。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "three"
+    ],
+    "audio": "audio_s",
+    "slow": "slow_s"
+  },
+  {
+    "id": "san",
+    "type": "syllable",
+    "text": "sān",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "s",
+      "an",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "s",
+    "final": "an"
+  },
+  {
+    "id": "three",
+    "type": "word",
+    "text": "三",
+    "py": "sān",
+    "ja": "さん",
+    "asset": "art_three",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_three",
+    "slow": "slow_three"
+  },
+  {
+    "id": "retroflex",
+    "type": "lesson",
+    "text": "舌尖后音",
+    "py": "",
+    "ja": "舌先を少し反らす音",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "zh",
+      "ch",
+      "sh",
+      "r"
+    ]
+  },
+  {
+    "id": "zh",
+    "type": "initial",
+    "text": "zh",
+    "py": "zhū",
+    "ja": "舌先を少し反らし、上の歯ぐきの奥につけます。少し離して息をそっと出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "pig"
+    ],
+    "audio": "audio_zh",
+    "slow": "slow_zh"
+  },
+  {
+    "id": "zhu",
+    "type": "syllable",
+    "text": "zhū",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "zh",
+      "u",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "zh",
+    "final": "u"
+  },
+  {
+    "id": "pig",
+    "type": "word",
+    "text": "猪",
+    "py": "zhū",
+    "ja": "ぶた",
+    "asset": "art_pig",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_pig",
+    "slow": "slow_pig"
+  },
+  {
+    "id": "ch",
+    "type": "initial",
+    "text": "ch",
+    "py": "chū",
+    "ja": "舌先を少し反らし、上の歯ぐきの奥につけます。離すときに息を強く出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "exit"
+    ],
+    "audio": "audio_ch",
+    "slow": "slow_ch"
+  },
+  {
+    "id": "chu",
+    "type": "syllable",
+    "text": "chū",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "ch",
+      "u",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "ch",
+    "final": "u"
+  },
+  {
+    "id": "exit",
+    "type": "word",
+    "text": "出",
+    "py": "chū",
+    "ja": "出る",
+    "asset": "art_exit",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_exit",
+    "slow": "slow_exit"
+  },
+  {
+    "id": "sh",
+    "type": "initial",
+    "text": "sh",
+    "py": "shū",
+    "ja": "舌先を少し反らし、上の歯ぐきの奥に近づけます。すき間から息を出し続けます。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "book"
+    ],
+    "audio": "audio_sh",
+    "slow": "slow_sh"
+  },
+  {
+    "id": "shu",
+    "type": "syllable",
+    "text": "shū",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "sh",
+      "u",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "sh",
+    "final": "u"
+  },
+  {
+    "id": "book",
+    "type": "word",
+    "text": "书",
+    "py": "shū",
+    "ja": "本",
+    "asset": "art_book",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_book",
+    "slow": "slow_book"
+  },
+  {
+    "id": "r",
+    "type": "initial",
+    "text": "r",
+    "py": "rè",
+    "ja": "舌先を少し反らし、上の歯ぐきの奥に近づけます。舌をつけずに、のどを震わせて声を出します。",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "hot"
+    ],
+    "audio": "audio_r",
+    "slow": "slow_r"
+  },
+  {
+    "id": "re",
+    "type": "syllable",
+    "text": "rè",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "r",
+      "e",
+      "tone4"
+    ],
+    "tone": 4,
+    "initial": "r",
+    "final": "e"
+  },
+  {
+    "id": "hot",
+    "type": "word",
+    "text": "热",
+    "py": "rè",
+    "ja": "暑い",
+    "asset": "art_hot",
+    "status": "draft",
+    "links": [],
+    "audio": "audio_hot",
+    "slow": "slow_hot"
+  },
+  {
+    "id": "simple_finals",
+    "type": "lesson",
+    "text": "单韵母",
+    "py": "",
+    "ja": "単母音",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "a",
+      "o",
+      "e",
+      "i",
+      "u",
+      "umlaut"
+    ]
+  },
+  {
+    "id": "o",
+    "type": "final",
+    "text": "o",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "wave"
+    ]
+  },
+  {
+    "id": "umlaut",
+    "type": "final",
+    "text": "ü",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "fish"
+    ]
+  },
+  {
+    "id": "ai",
+    "type": "final",
+    "text": "ai",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "love"
+    ]
+  },
+  {
+    "id": "ei",
+    "type": "final",
+    "text": "ei",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "cup"
+    ]
+  },
+  {
+    "id": "ui",
+    "type": "final",
+    "text": "ui",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "water"
+    ]
+  },
+  {
+    "id": "ou",
+    "type": "final",
+    "text": "ou",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "dog"
+    ]
+  },
+  {
+    "id": "iu",
+    "type": "final",
+    "text": "iu",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "cow"
+    ]
+  },
+  {
+    "id": "ie",
+    "type": "final",
+    "text": "ie",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "shoe"
+    ]
+  },
+  {
+    "id": "umlaut_e",
+    "type": "final",
+    "text": "üe",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "moon"
+    ]
+  },
+  {
+    "id": "er",
+    "type": "final",
+    "text": "er",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "ear"
+    ]
+  },
+  {
+    "id": "compound_finals",
+    "type": "lesson",
+    "text": "复韵母",
+    "py": "",
+    "ja": "複合母音",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "ai",
+      "ei",
+      "ui",
+      "ao",
+      "ou",
+      "iu",
+      "ie",
+      "umlaut_e"
+    ]
+  },
+  {
+    "id": "ma",
+    "type": "syllable",
+    "text": "mā",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "m",
+      "a",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "m",
+    "final": "a"
+  },
+  {
+    "id": "mother",
+    "type": "word",
+    "text": "妈",
+    "py": "mā",
+    "ja": "お母さん",
+    "asset": "art_mother",
+    "status": "draft",
+    "links": [
+      "ma"
+    ],
+    "audio": "audio_mother",
+    "slow": "slow_mother"
+  },
+  {
+    "id": "bo",
+    "type": "syllable",
+    "text": "bō",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "b",
+      "o",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "b",
+    "final": "o"
+  },
+  {
+    "id": "wave",
+    "type": "word",
+    "text": "波",
+    "py": "bō",
+    "ja": "波",
+    "asset": "art_wave",
+    "status": "draft",
+    "links": [
+      "bo"
+    ],
+    "audio": "audio_wave",
+    "slow": "slow_wave"
+  },
+  {
+    "id": "he",
+    "type": "syllable",
+    "text": "hé",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "h",
+      "e",
+      "tone2"
+    ],
+    "tone": 2,
+    "initial": "h",
+    "final": "e"
+  },
+  {
+    "id": "river",
+    "type": "word",
+    "text": "河",
+    "py": "hé",
+    "ja": "川",
+    "asset": "art_river",
+    "status": "draft",
+    "links": [
+      "he"
+    ],
+    "audio": "audio_river",
+    "slow": "slow_river"
+  },
+  {
+    "id": "mi",
+    "type": "syllable",
+    "text": "mǐ",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "m",
+      "i",
+      "tone3"
+    ],
+    "tone": 3,
+    "initial": "m",
+    "final": "i"
+  },
+  {
+    "id": "rice",
+    "type": "word",
+    "text": "米",
+    "py": "mǐ",
+    "ja": "お米",
+    "asset": "word_rice",
+    "status": "draft",
+    "links": [
+      "mi"
+    ],
+    "audio": "audio_rice",
+    "slow": "slow_rice"
+  },
+  {
+    "id": "yu",
+    "type": "syllable",
+    "text": "yú",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "umlaut",
+      "tone2"
+    ],
+    "tone": 2,
+    "initial": null,
+    "final": "umlaut"
+  },
+  {
+    "id": "fish",
+    "type": "word",
+    "text": "鱼",
+    "py": "yú",
+    "ja": "魚",
+    "asset": "art_fish",
+    "status": "draft",
+    "links": [
+      "yu"
+    ],
+    "audio": "audio_fish",
+    "slow": "slow_fish"
+  },
+  {
+    "id": "ai_love",
+    "type": "syllable",
+    "text": "ài",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "ai",
+      "tone4"
+    ],
+    "tone": 4,
+    "initial": null,
+    "final": "ai"
+  },
+  {
+    "id": "love",
+    "type": "word",
+    "text": "爱",
+    "py": "ài",
+    "ja": "愛",
+    "asset": "spot_heart",
+    "status": "draft",
+    "links": [
+      "ai_love"
+    ],
+    "audio": "audio_love",
+    "slow": "slow_love"
+  },
+  {
+    "id": "bei",
+    "type": "syllable",
+    "text": "bēi",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "b",
+      "ei",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "b",
+    "final": "ei"
+  },
+  {
+    "id": "cup",
+    "type": "word",
+    "text": "杯",
+    "py": "bēi",
+    "ja": "コップ",
+    "asset": "spot_cup",
+    "status": "draft",
+    "links": [
+      "bei"
+    ],
+    "audio": "audio_cup",
+    "slow": "slow_cup"
+  },
+  {
+    "id": "shui",
+    "type": "syllable",
+    "text": "shuǐ",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "sh",
+      "ui",
+      "tone3"
+    ],
+    "tone": 3,
+    "initial": "sh",
+    "final": "ui"
+  },
+  {
+    "id": "water",
+    "type": "word",
+    "text": "水",
+    "py": "shuǐ",
+    "ja": "水",
+    "asset": "word_water",
+    "status": "draft",
+    "links": [
+      "shui"
+    ],
+    "audio": "audio_water",
+    "slow": "slow_water"
+  },
+  {
+    "id": "gou",
+    "type": "syllable",
+    "text": "gǒu",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "g",
+      "ou",
+      "tone3"
+    ],
+    "tone": 3,
+    "initial": "g",
+    "final": "ou"
+  },
+  {
+    "id": "dog",
+    "type": "word",
+    "text": "狗",
+    "py": "gǒu",
+    "ja": "犬",
+    "asset": "art_dog",
+    "status": "draft",
+    "links": [
+      "gou"
+    ],
+    "audio": "audio_dog",
+    "slow": "slow_dog"
+  },
+  {
+    "id": "niu",
+    "type": "syllable",
+    "text": "niú",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "n",
+      "iu",
+      "tone2"
+    ],
+    "tone": 2,
+    "initial": "n",
+    "final": "iu"
+  },
+  {
+    "id": "cow",
+    "type": "word",
+    "text": "牛",
+    "py": "niú",
+    "ja": "牛",
+    "asset": "art_cow",
+    "status": "draft",
+    "links": [
+      "niu"
+    ],
+    "audio": "audio_cow",
+    "slow": "slow_cow"
+  },
+  {
+    "id": "xie",
+    "type": "syllable",
+    "text": "xié",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "x",
+      "ie",
+      "tone2"
+    ],
+    "tone": 2,
+    "initial": "x",
+    "final": "ie"
+  },
+  {
+    "id": "shoe",
+    "type": "word",
+    "text": "鞋",
+    "py": "xié",
+    "ja": "靴",
+    "asset": "art_shoe",
+    "status": "draft",
+    "links": [
+      "xie"
+    ],
+    "audio": "audio_shoe",
+    "slow": "slow_shoe"
+  },
+  {
+    "id": "yue",
+    "type": "syllable",
+    "text": "yuè",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "umlaut_e",
+      "tone4"
+    ],
+    "tone": 4,
+    "initial": null,
+    "final": "umlaut_e"
+  },
+  {
+    "id": "moon",
+    "type": "word",
+    "text": "月",
+    "py": "yuè",
+    "ja": "月",
+    "asset": "art_moon",
+    "status": "draft",
+    "links": [
+      "yue"
+    ],
+    "audio": "audio_moon",
+    "slow": "slow_moon"
+  },
+  {
+    "id": "er_ear",
+    "type": "syllable",
+    "text": "ěr",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "er",
+      "tone3"
+    ],
+    "tone": 3,
+    "initial": null,
+    "final": "er"
+  },
+  {
+    "id": "ear",
+    "type": "word",
+    "text": "耳",
+    "py": "ěr",
+    "ja": "耳",
+    "asset": "art_ear",
+    "status": "draft",
+    "links": [
+      "er_ear"
+    ],
+    "audio": "audio_ear",
+    "slow": "slow_ear"
+  },
+  {
+    "id": "front_nasal",
+    "type": "lesson",
+    "text": "前鼻韵母",
+    "py": "",
+    "ja": "鼻母音　-n",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "an",
+      "en",
+      "in",
+      "un",
+      "umlaut_n"
+    ]
+  },
+  {
+    "id": "back_nasal",
+    "type": "lesson",
+    "text": "后鼻韵母",
+    "py": "",
+    "ja": "鼻母音　-ng",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "ang",
+      "eng",
+      "ing",
+      "ong"
+    ]
+  },
+  {
+    "id": "en",
+    "type": "final",
+    "text": "en",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "door"
+    ]
+  },
+  {
+    "id": "men",
+    "type": "syllable",
+    "text": "mén",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "m",
+      "en",
+      "tone2"
+    ],
+    "tone": 2,
+    "initial": "m",
+    "final": "en"
+  },
+  {
+    "id": "door",
+    "type": "word",
+    "text": "门",
+    "py": "mén",
+    "ja": "ドア",
+    "asset": "art_door",
+    "status": "draft",
+    "links": [
+      "men"
+    ],
+    "audio": "audio_door",
+    "slow": "slow_door"
+  },
+  {
+    "id": "in",
+    "type": "final",
+    "text": "in",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "heart"
+    ]
+  },
+  {
+    "id": "xin",
+    "type": "syllable",
+    "text": "xīn",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "x",
+      "in",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "x",
+    "final": "in"
+  },
+  {
+    "id": "heart",
+    "type": "word",
+    "text": "心",
+    "py": "xīn",
+    "ja": "こころ",
+    "asset": "spot_heart",
+    "status": "draft",
+    "links": [
+      "xin"
+    ],
+    "audio": "audio_heart",
+    "slow": "slow_heart"
+  },
+  {
+    "id": "un",
+    "type": "final",
+    "text": "un",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "spring"
+    ]
+  },
+  {
+    "id": "chun",
+    "type": "syllable",
+    "text": "chūn",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "ch",
+      "un",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "ch",
+    "final": "un"
+  },
+  {
+    "id": "spring",
+    "type": "word",
+    "text": "春",
+    "py": "chūn",
+    "ja": "春（はる）",
+    "asset": "art_spring",
+    "status": "draft",
+    "links": [
+      "chun"
+    ],
+    "audio": "audio_spring",
+    "slow": "slow_spring"
+  },
+  {
+    "id": "umlaut_n",
+    "type": "final",
+    "text": "ün",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "cloud"
+    ]
+  },
+  {
+    "id": "yun",
+    "type": "syllable",
+    "text": "yún",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "umlaut_n",
+      "tone2"
+    ],
+    "tone": 2,
+    "initial": null,
+    "final": "umlaut_n"
+  },
+  {
+    "id": "cloud",
+    "type": "word",
+    "text": "云",
+    "py": "yún",
+    "ja": "雲",
+    "asset": "art_cloud",
+    "status": "draft",
+    "links": [
+      "yun"
+    ],
+    "audio": "audio_cloud",
+    "slow": "slow_cloud"
+  },
+  {
+    "id": "ang",
+    "type": "final",
+    "text": "ang",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "candy"
+    ]
+  },
+  {
+    "id": "tang",
+    "type": "syllable",
+    "text": "táng",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "t",
+      "ang",
+      "tone2"
+    ],
+    "tone": 2,
+    "initial": "t",
+    "final": "ang"
+  },
+  {
+    "id": "candy",
+    "type": "word",
+    "text": "糖",
+    "py": "táng",
+    "ja": "あめ（お菓子）",
+    "asset": "art_candy",
+    "status": "draft",
+    "links": [
+      "tang"
+    ],
+    "audio": "audio_candy",
+    "slow": "slow_candy"
+  },
+  {
+    "id": "eng",
+    "type": "final",
+    "text": "eng",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "wind"
+    ]
+  },
+  {
+    "id": "feng",
+    "type": "syllable",
+    "text": "fēng",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "f",
+      "eng",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "f",
+    "final": "eng"
+  },
+  {
+    "id": "wind",
+    "type": "word",
+    "text": "风",
+    "py": "fēng",
+    "ja": "風",
+    "asset": "art_wind",
+    "status": "draft",
+    "links": [
+      "feng"
+    ],
+    "audio": "audio_wind",
+    "slow": "slow_wind"
+  },
+  {
+    "id": "ing",
+    "type": "final",
+    "text": "ing",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "ice"
+    ]
+  },
+  {
+    "id": "bing",
+    "type": "syllable",
+    "text": "bīng",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "b",
+      "ing",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "b",
+    "final": "ing"
+  },
+  {
+    "id": "ice",
+    "type": "word",
+    "text": "冰",
+    "py": "bīng",
+    "ja": "氷",
+    "asset": "art_ice",
+    "status": "draft",
+    "links": [
+      "bing"
+    ],
+    "audio": "audio_ice",
+    "slow": "slow_ice"
+  },
+  {
+    "id": "ong",
+    "type": "final",
+    "text": "ong",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "bell"
+    ]
+  },
+  {
+    "id": "zhong",
+    "type": "syllable",
+    "text": "zhōng",
+    "py": "",
+    "ja": "",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "zh",
+      "ong",
+      "tone1"
+    ],
+    "tone": 1,
+    "initial": "zh",
+    "final": "ong"
+  },
+  {
+    "id": "bell",
+    "type": "word",
+    "text": "钟",
+    "py": "zhōng",
+    "ja": "鐘（かね）",
+    "asset": "art_bell",
+    "status": "draft",
+    "links": [
+      "zhong"
+    ],
+    "audio": "audio_bell",
+    "slow": "slow_bell"
+  },
+  {
+    "id": "tones",
+    "type": "lesson",
+    "text": "声调",
+    "py": "",
+    "ja": "声調",
+    "asset": "",
+    "status": "draft",
+    "links": [
+      "tone1",
+      "tone2",
+      "tone3",
+      "tone4",
+      "tone0"
+    ]
+  },
+  {
+    "id": "tone0",
+    "type": "tone",
+    "text": "轻声",
+    "ja": "軽声",
+    "links": [
+      "mother"
+    ],
+    "asset": "art_mother",
+    "py": "māma",
+    "status": "draft"
+  },
+  {
+    "id": "blending",
+    "type": "lesson",
+    "text": "拼读",
+    "ja": "音の組み合わせ",
+    "asset": "",
+    "py": "",
+    "status": "draft",
+    "links": [
+      "ba",
+      "pa",
+      "mao",
+      "fan"
+    ]
+  },
+  {
+    "id": "spell_yu",
+    "type": "spelling_rule",
+    "text": "ü → yu",
+    "ja": "単独のとき",
+    "py": "",
+    "asset": "",
+    "links": [
+      "umlaut",
+      "yu",
+      "fish"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "spell_yue",
+    "type": "spelling_rule",
+    "text": "üe → yue",
+    "ja": "単独のとき",
+    "py": "",
+    "asset": "",
+    "links": [
+      "umlaut_e",
+      "yue",
+      "moon"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "spell_yun",
+    "type": "spelling_rule",
+    "text": "ün → yun",
+    "ja": "単独のとき",
+    "py": "",
+    "asset": "",
+    "links": [
+      "umlaut_n",
+      "yun",
+      "cloud"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "spell_ui",
+    "type": "spelling_rule",
+    "text": "uei → ui",
+    "ja": "子音のあと",
+    "py": "",
+    "asset": "",
+    "links": [
+      "ui",
+      "shui",
+      "water"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "spell_iu",
+    "type": "spelling_rule",
+    "text": "iou → iu",
+    "ja": "子音のあと",
+    "py": "",
+    "asset": "",
+    "links": [
+      "iu",
+      "niu",
+      "cow"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "spell_un",
+    "type": "spelling_rule",
+    "text": "uen → un",
+    "ja": "子音のあと",
+    "py": "",
+    "asset": "",
+    "links": [
+      "un",
+      "chun",
+      "spring"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "spelling",
+    "type": "lesson",
+    "text": "拼写规则",
+    "py": "",
+    "ja": "発音・表記のルール",
+    "asset": "",
+    "links": [
+      "spell_yu",
+      "spell_yue",
+      "spell_yun",
+      "spell_ui",
+      "spell_iu",
+      "spell_un"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "like_dog",
+    "text": "我喜欢狗。",
+    "py": "Wǒ xǐhuan gǒu.",
+    "ja": "犬が好き。",
+    "type": "sentence",
+    "asset": "art_dog",
+    "links": [
+      "dog"
+    ],
+    "status": "draft",
+    "audio": "audio_like_dog",
+    "slow": "slow_like_dog"
+  },
+  {
+    "id": "my_book",
+    "text": "这是我的书。",
+    "py": "Zhè shì wǒ de shū.",
+    "ja": "これは私の本です。",
+    "type": "sentence",
+    "asset": "art_book",
+    "links": [
+      "book"
+    ],
+    "status": "draft",
+    "audio": "audio_my_book",
+    "slow": "slow_my_book"
+  },
+  {
+    "id": "want_candy",
+    "text": "我想吃糖。",
+    "py": "Wǒ xiǎng chī táng.",
+    "ja": "あめが食べたい。",
+    "type": "sentence",
+    "asset": "art_candy",
+    "links": [
+      "candy"
+    ],
+    "status": "draft",
+    "audio": "audio_want_candy",
+    "slow": "slow_want_candy"
+  },
+  {
+    "id": "hot_today",
+    "text": "今天很热。",
+    "py": "Jīntiān hěn rè.",
+    "ja": "今日は暑いね。",
+    "type": "sentence",
+    "asset": "art_hot",
+    "links": [
+      "hot"
+    ],
+    "status": "draft",
+    "audio": "audio_hot_today",
+    "slow": "slow_hot_today"
+  }
+]

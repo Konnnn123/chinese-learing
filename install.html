@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fffdf8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ことばのたね">
+  <link rel="apple-touch-icon" href="./icons/Icon-192.png">
+  <link rel="icon" href="./favicon.png">
+  <link rel="manifest" href="./manifest.json">
+  <title>ホーム画面に追加 ｜ ことばのたね</title>
+  <style>
+    body{margin:0;background:#fffdf8;color:#29443c;font:16px/1.75 system-ui,sans-serif}
+    main{max-width:26rem;margin:auto;padding:clamp(2rem,8vh,6rem) 22px;text-align:center}
+    img{border-radius:25%;box-shadow:0 6px 24px #29443c13}
+    h1{font-size:1.65rem;margin:12px 0 6px}p{margin:0 0 24px}
+    details{text-align:left;background:#e4efde;border-radius:22px;margin:14px 0}
+    details+details{background:#dceef0}
+    summary{padding:15px 20px;font-weight:600;cursor:pointer}
+    ol{margin:0;padding:0 22px 18px 44px}li+li{margin-top:6px}
+    a,button{display:block;box-sizing:border-box;width:100%;padding:13px 8px;border:0;border-radius:28px;background:#2c6455;color:white;font:inherit;font-weight:bold;cursor:pointer;text-decoration:none}
+    button[hidden]{display:none}button:not([hidden])~a{background:transparent;color:#2c6455;text-decoration:underline}
+    small{display:block;margin:20px auto}
+  </style>
+</head>
+<body>
+  <main>
+    <img src="./icons/Icon-192.png" width="112" height="112" alt="">
+    <h1>ことばのたね</h1>
+    <p>ホーム画面に追加すると、<br>うさぎをタップするだけで学べます。</p>
+    <button id="install" hidden>ホーム画面に追加</button>
+    <details id="android" open>
+      <summary>Android ・ Chrome</summary>
+      <ol><li>下の「学習ページを開く」をタップします。</li><li>右上の「︙」から「ホーム画面に追加」を選びます。</li><li>「インストール」または「ショートカットを作成」を選び、画面の案内に従います。</li></ol>
+    </details>
+    <details id="ios">
+      <summary>iPhone ・ Safari</summary>
+      <ol><li>下の「学習ページを開く」をタップします。</li><li>共有メニューから「ホーム画面に追加」を選びます。</li><li>「Webアプリとして開く」があればオンにして、「追加」をタップします。</li></ol>
+    </details>
+    <small>LINEやWeChatで開いた方は、ChromeまたはSafariで開き直してください。</small>
+    <a href="./">学習ページを開く</a>
+  </main>
+  <script>
+    if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) location.replace('./')
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+      document.querySelector('#android').open=false
+      document.querySelector('#ios').open=true
+    }
+    const button=document.querySelector('#install')
+    addEventListener('beforeinstallprompt',event=>{
+      event.preventDefault()
+      button.hidden=false
+      button.onclick=async()=>{
+        button.hidden=true
+        await event.prompt()
+      }
+    })
+    addEventListener('appinstalled',()=>location.replace('./'))
+  </script>
+</body>
+</html>

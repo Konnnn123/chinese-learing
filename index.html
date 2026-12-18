@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <base href="./">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fffdf8">
+  <meta name="description" content="先生の発音を聞いて、絵といっしょに中国語のピンインを学ぼう。">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ことばのたね">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>ことばのたね</title>
+  <style>
+    html,body{background:#fffdf8;color:#29443c;margin:0}
+    main{position:fixed;inset:0;display:grid;place-content:center;text-align:center;font:16px/1.6 system-ui,sans-serif}
+    img{border-radius:30%;margin:auto}h1{font-size:24px;margin:18px 0 6px}
+    button{background:#2c6455;color:white;border:none;border-radius:24px;padding:14px;font:inherit}
+  </style>
+</head>
+<body>
+  <main id="welcome" role="status">
+    <img src="icons/Icon-192.png" width="96" height="96" alt="">
+    <h1>ことばのたね</h1>
+    <div id="msg">読み込んでいます…</div>
+    <button hidden onclick="location.reload()">もう一度試す</button>
+    <noscript>JavaScript を有効にしてください。</noscript>
+  </main>
+  <script>
+    function retry(){
+      document.querySelector('#msg').textContent='通信環境をご確認ください。'
+      document.querySelector('button').hidden=false
+    }
+    const timer=setTimeout(retry,45000)
+    addEventListener('flutter-first-frame',()=>{
+      clearTimeout(timer)
+      document.querySelector('#welcome')?.remove()
+    },{once:true})
+  </script>
+  <script src="flutter_bootstrap.js" async onerror="retry()"></script>
+</body>
+</html>

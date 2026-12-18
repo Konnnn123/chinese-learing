@@ -1,0 +1,1847 @@
+{
+  "version": 1,
+  "lesson": "lesson",
+  "practice": "quiz",
+  "start": "m",
+  "stage": "入門",
+  "themes": [
+    {
+      "name": "動物",
+      "asset": "spot_cat",
+      "ids": [
+        "cat",
+        "like",
+        "chicken",
+        "pig",
+        "fish",
+        "dog",
+        "cow",
+        "like_dog",
+        "my_book",
+        "want_candy",
+        "hot_today"
+      ]
+    },
+    {
+      "name": "植物",
+      "asset": "spot_leaf",
+      "ids": [
+        "grass"
+      ]
+    },
+    {
+      "name": "食べ物",
+      "asset": "spot_rice",
+      "ids": [
+        "meal",
+        "mushroom",
+        "rice",
+        "candy"
+      ]
+    },
+    {
+      "name": "果物",
+      "asset": "spot_apple",
+      "ids": [
+        "pear"
+      ]
+    },
+    {
+      "name": "飲み物",
+      "asset": "spot_cup",
+      "ids": [
+        "water"
+      ]
+    },
+    {
+      "name": "日用品",
+      "asset": "spot_bag",
+      "ids": [
+        "book",
+        "cup",
+        "shoe",
+        "ear",
+        "door",
+        "bell"
+      ]
+    },
+    {
+      "name": "自然",
+      "asset": "spot_hills",
+      "ids": [
+        "drop",
+        "mud",
+        "hot",
+        "wave",
+        "river",
+        "moon",
+        "spring",
+        "cloud",
+        "wind",
+        "ice"
+      ]
+    },
+    {
+      "name": "色",
+      "asset": "spot_palette",
+      "ids": []
+    },
+    {
+      "name": "数字",
+      "asset": "spot_blocks",
+      "ids": [
+        "eight",
+        "seven",
+        "three"
+      ]
+    },
+    {
+      "name": "動作",
+      "asset": "spot_hop",
+      "ids": [
+        "lie",
+        "kick",
+        "cry",
+        "exhale",
+        "inhale",
+        "exit"
+      ]
+    },
+    {
+      "name": "気持ち",
+      "asset": "spot_heart",
+      "ids": [
+        "like",
+        "love",
+        "heart"
+      ]
+    },
+    {
+      "name": "日常会話",
+      "asset": "spot_chat",
+      "ids": [
+        "like",
+        "early",
+        "mother"
+      ]
+    }
+  ],
+  "pinyin": [
+    {
+      "name": "声母",
+      "hint": "子音",
+      "sample": "b  p  m  f",
+      "asset": "spot_hop",
+      "instruction": "ことばの最初の音に注目しよう。"
+    },
+    {
+      "name": "韻母",
+      "hint": "母音",
+      "sample": "a  o  e  i  u  ü",
+      "asset": "spot_leaf",
+      "lesson": "simple_finals",
+      "moreLessons": [
+        {
+          "id": "compound_finals",
+          "name": "複合母音",
+          "example": "ou"
+        },
+        {
+          "id": "er",
+          "name": "特殊な韻母　er",
+          "example": "er"
+        },
+        {
+          "id": "front_nasal",
+          "name": "鼻母音　-n",
+          "example": "en"
+        },
+        {
+          "id": "back_nasal",
+          "name": "鼻母音　-ng",
+          "example": "ang"
+        }
+      ],
+      "instruction": "母音と、鼻に響く音を聞いてみよう。",
+      "example": "a"
+    },
+    {
+      "name": "声調",
+      "hint": "音の高さ",
+      "sample": "ā  á  ǎ  à",
+      "asset": "spot_hills",
+      "lesson": "tones"
+    },
+    {
+      "name": "音の組み合わせ",
+      "hint": "音をつなぐ",
+      "heading": "音をつなげよう",
+      "instruction": "絵を選んで、２つの音をつなげてみよう。",
+      "sample": "m + āo",
+      "asset": "spot_blocks",
+      "lesson": "blending"
+    },
+    {
+      "name": "発音・表記のルール",
+      "hint": "ピンインの書き方",
+      "sample": "yú ・ niú",
+      "heading": "ピンインの書き方",
+      "shortLabels": {
+        "spring": "春"
+      },
+      "instruction": "絵を選んで、音とつづりを確かめよう。",
+      "sections": [
+        {
+          "title": "y で始める",
+          "hint": "ü・üe・ün の前に子音がないとき",
+          "ids": [
+            "spell_yu",
+            "spell_yue",
+            "spell_yun"
+          ]
+        },
+        {
+          "title": "短く書く",
+          "hint": "子音のあとでは、真ん中の文字を省きます。",
+          "ids": [
+            "spell_ui",
+            "spell_iu",
+            "spell_un"
+          ]
+        }
+      ],
+      "asset": "intro_pencil",
+      "lesson": "spelling"
+    }
+  ],
+  "groups": [
+    "b p m f",
+    "d t n l",
+    "g k h",
+    "j q x",
+    "z c s",
+    "zh ch sh r"
+  ],
+  "tips": {
+    "m": "両唇を閉じて鼻に声を響かせ、\n唇を開いて母音へ。",
+    "b": "両唇を閉じて、\n強く息を出さずに開きます。",
+    "p": "両唇を閉じて、\n開くときに強く息を出します。",
+    "f": "上の前歯を下唇にそっと当て、\nすき間から息を出します。",
+    "d": "舌先を上の歯ぐきにつけ、息を強く出さずに離します。",
+    "t": "舌先を上の歯ぐきにつけ、強く息を出して離します。",
+    "n": "舌先を上の歯ぐきにつけたまま、鼻から息を出して声を出します。",
+    "l": "舌先を上の歯ぐきにつけて、舌の横から息を出しながら声を出します。",
+    "g": "舌の奥を上あごの柔らかいところにつけて、息を強く出さずに離します。",
+    "k": "舌の奥を上あごの柔らかいところにつけて、離すときに息を強く出します。",
+    "h": "舌の奥を少し上げて、上あごとのすき間に息を通します。",
+    "j": "舌先を下の前歯の裏につけます。舌の前のほうを上あごにつけ、少し離して息をそっと出します。",
+    "q": "舌先を下の前歯の裏につけます。舌の前のほうを上あごにつけ、離すときに息を強く出します。",
+    "x": "舌先を下の前歯の裏につけます。舌の前のほうを持ち上げ、上あごとのすき間に息を通します。",
+    "z": "舌先を上の前歯の裏につけます。少し離して、すき間から息をそっと出します。",
+    "c": "舌先を上の前歯の裏につけます。少し離して、すき間から息を強く出します。",
+    "s": "舌先を上の前歯の裏に近づけ、細いすき間から息を出し続けます。",
+    "zh": "舌先を少し反らし、上の歯ぐきの奥につけます。少し離して息をそっと出します。",
+    "ch": "舌先を少し反らし、上の歯ぐきの奥につけます。離すときに息を強く出します。",
+    "sh": "舌先を少し反らし、上の歯ぐきの奥に近づけます。すき間から息を出し続けます。",
+    "r": "舌先を少し反らし、上の歯ぐきの奥に近づけます。舌をつけずに、のどを震わせて声を出します。",
+    "a": "あごを下げて、舌を低く平らにします。",
+    "o": "唇で小さな輪を作り、少し前に出します。",
+    "e": "唇の力を抜き、舌の奥を少し上げます。",
+    "i": "口角を左右に引き、舌の前のほうを高くします。",
+    "u": "唇を前に突き出し、舌の奥を高くします。",
+    "umlaut": "「イ」と言いながら、舌を動かさずに唇だけを丸めます。",
+    "ai": "口を大きく開き、声を止めずに「イ」の口へ近づけます。",
+    "ei": "「エ」に近い音から、なめらかに「イ」の口へ移ります。",
+    "ui": "唇を丸めて短く u を出し、そのまま ei へ移ります。",
+    "ao": "口を大きく開き、声を出したまま唇を丸めていきます。",
+    "ou": "「オ」に近い音から、唇を前に突き出して口を狭めます。",
+    "iu": "短い i から、声を止めずに ou へ移ります。",
+    "ie": "「イ」の口から、舌の前のほうを少し下げて「エ」に近い音へ移ります。",
+    "umlaut_e": "ü の口から、唇の丸みをゆるめて「エ」に近い音へ移ります。",
+    "er": "口を少し開き、舌先を上あごにつけずに反らして、ひと息で声を出します。",
+    "an": "最後に舌先を上の歯ぐきにつけ、鼻に響かせます。",
+    "en": "最後に舌先を上の歯ぐきにつけ、鼻に響かせます。",
+    "in": "最後に舌先を上の歯ぐきにつけ、鼻に響かせます。",
+    "un": "最後に舌先を上の歯ぐきにつけ、鼻に響かせます。",
+    "umlaut_n": "最後に舌先を上の歯ぐきにつけ、鼻に響かせます。",
+    "ang": "舌先は下げたまま、舌の奥を上あごの奥につけて鼻に響かせます。",
+    "eng": "舌先は下げたまま、舌の奥を上あごの奥につけて鼻に響かせます。",
+    "ing": "舌先は下げたまま、舌の奥を上あごの奥につけて鼻に響かせます。",
+    "ong": "舌先は下げたまま、舌の奥を上あごの奥につけて鼻に響かせます。"
+  },
+  "contrast": {
+    "ids": [
+      "b",
+      "p"
+    ],
+    "text": "薄いティッシュを口の少し前に垂らし、同じ高さと声の大きさで交互に発音します。pā のほうが、出だしで紙が大きく揺れるか見てみましょう。",
+    "title": "b と p の違いは？",
+    "instruction": "口の前にティッシュを持って、発音してみよう。",
+    "labels": {
+      "b": "息を強く\n吹き出さない",
+      "p": "息を強く\n吹き出す"
+    }
+  },
+  "pinyinGuide": {
+    "status": "draft",
+    "sounds": {
+      "b": {
+        "syllable": "ba",
+        "marked": "ā",
+        "gesture": "release",
+        "cue": "息は弱く",
+        "word": "eight",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "息を強く吹き出さない音",
+          "isolatedAudio": "initial_b",
+          "callAudio": "call_b",
+          "callPinyin": "bō",
+          "demo": "demo_b"
+        }
+      },
+      "p": {
+        "syllable": "pa",
+        "marked": "ā",
+        "gesture": "aspirate",
+        "cue": "息を強く",
+        "word": "lie",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "息を強く吹き出す音",
+          "isolatedAudio": "initial_p",
+          "callAudio": "call_p",
+          "callPinyin": "pō",
+          "demo": "demo_p"
+        }
+      },
+      "m": {
+        "syllable": "mao",
+        "marked": "āo",
+        "gesture": "nasal",
+        "cue": "鼻に響かせる",
+        "word": "cat",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "鼻に声を響かせる音",
+          "isolatedAudio": "initial_m",
+          "callAudio": "call_m",
+          "callPinyin": "mō",
+          "demo": "demo_m"
+        }
+      },
+      "f": {
+        "syllable": "fan",
+        "marked": "àn",
+        "gesture": "friction",
+        "cue": "上の歯と下唇",
+        "word": "meal",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "上の歯と下唇で作る音",
+          "isolatedAudio": "initial_f",
+          "callAudio": "call_f",
+          "callPinyin": "fó",
+          "demo": "demo_f"
+        }
+      },
+      "d": {
+        "syllable": "di",
+        "marked": "ī",
+        "gesture": "tongue",
+        "cue": "息を強く吹き出さない音",
+        "word": "drop",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "息を強く吹き出さない音",
+          "demo": "demo_d"
+        }
+      },
+      "t": {
+        "syllable": "ti",
+        "marked": "ī",
+        "gesture": "tongue",
+        "cue": "息を強く吹き出す音",
+        "word": "kick",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "息を強く吹き出す音",
+          "demo": "demo_t"
+        }
+      },
+      "n": {
+        "syllable": "ni",
+        "marked": "í",
+        "gesture": "tongue",
+        "cue": "鼻から息を出す音",
+        "word": "mud",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "鼻から息を出す音",
+          "demo": "demo_n"
+        }
+      },
+      "l": {
+        "syllable": "li",
+        "marked": "í",
+        "gesture": "tongue",
+        "cue": "舌の横から息を出す音",
+        "word": "pear",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌の横から息を出す音",
+          "demo": "demo_l"
+        }
+      },
+      "g": {
+        "syllable": "gu",
+        "marked": "ū",
+        "gesture": "tongue",
+        "cue": "舌の奥で息を止めて、そっと離す音",
+        "word": "mushroom",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌の奥で息を止めて、そっと離す音",
+          "demo": "demo_g"
+        }
+      },
+      "k": {
+        "syllable": "ku",
+        "marked": "ū",
+        "gesture": "tongue",
+        "cue": "舌の奥から息を強く出す音",
+        "word": "cry",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌の奥から息を強く出す音",
+          "demo": "demo_k"
+        }
+      },
+      "h": {
+        "syllable": "hu",
+        "marked": "ū",
+        "gesture": "tongue",
+        "cue": "舌の奥ですき間を作って出す音",
+        "word": "exhale",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌の奥ですき間を作って出す音",
+          "demo": "demo_h"
+        }
+      },
+      "j": {
+        "syllable": "ji",
+        "marked": "ī",
+        "gesture": "tongue",
+        "cue": "舌の前のほうで息を止め、そっと出す音",
+        "word": "chicken",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌の前のほうで息を止め、そっと出す音",
+          "demo": "demo_j"
+        }
+      },
+      "q": {
+        "syllable": "qi",
+        "marked": "ī",
+        "gesture": "tongue",
+        "cue": "舌の前のほうから息を強く出す音",
+        "word": "seven",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌の前のほうから息を強く出す音",
+          "demo": "demo_q"
+        }
+      },
+      "x": {
+        "syllable": "xi",
+        "marked": "ī",
+        "gesture": "tongue",
+        "cue": "舌の前のほうに息を通す音",
+        "word": "inhale",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌の前のほうに息を通す音",
+          "demo": "demo_x"
+        }
+      },
+      "z": {
+        "syllable": "zao",
+        "marked": "ǎo",
+        "gesture": "tongue",
+        "cue": "前歯の裏から息をそっと出す音",
+        "word": "early",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "前歯の裏から息をそっと出す音",
+          "demo": "demo_z"
+        }
+      },
+      "c": {
+        "syllable": "cao",
+        "marked": "ǎo",
+        "gesture": "tongue",
+        "cue": "前歯の裏から息を強く出す音",
+        "word": "grass",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "前歯の裏から息を強く出す音",
+          "demo": "demo_c"
+        }
+      },
+      "s": {
+        "syllable": "san",
+        "marked": "ān",
+        "gesture": "tongue",
+        "cue": "前歯の近くで息を通す音",
+        "word": "three",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "前歯の近くで息を通す音",
+          "demo": "demo_s"
+        }
+      },
+      "zh": {
+        "syllable": "zhu",
+        "marked": "ū",
+        "gesture": "tongue",
+        "cue": "舌先を反らして息をそっと出す音",
+        "word": "pig",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌先を反らして息をそっと出す音",
+          "demo": "demo_zh"
+        }
+      },
+      "ch": {
+        "syllable": "chu",
+        "marked": "ū",
+        "gesture": "tongue",
+        "cue": "舌先を反らして息を強く出す音",
+        "word": "exit",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌先を反らして息を強く出す音",
+          "demo": "demo_ch"
+        }
+      },
+      "sh": {
+        "syllable": "shu",
+        "marked": "ū",
+        "gesture": "tongue",
+        "cue": "舌先を反らして息を通す音",
+        "word": "book",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌先を反らして息を通す音",
+          "demo": "demo_sh"
+        }
+      },
+      "r": {
+        "syllable": "re",
+        "marked": "è",
+        "gesture": "tongue",
+        "cue": "舌先を反らして声を出す音",
+        "word": "hot",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "hint": "舌先を反らして声を出す音",
+          "demo": "demo_r"
+        }
+      },
+      "a": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "vowel_a",
+          "hint": "口を大きく開く音",
+          "recording": "第1課・練習カード 19"
+        },
+        "lips": [
+          0.72,
+          0.48
+        ],
+        "sourceClip": "audios/audio-6604bade86b64.mp3",
+        "status": "draft",
+        "word": "mother",
+        "syllable": "ma",
+        "marked": "ā"
+      },
+      "o": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "vowel_o",
+          "hint": "唇を丸くする音",
+          "recording": "第1課・練習カード 19"
+        },
+        "lips": [
+          0.44,
+          0.35
+        ],
+        "sourceClip": "audios/audio-6604bb7b560a8.mp3",
+        "status": "draft",
+        "word": "wave",
+        "syllable": "bo",
+        "marked": "ō"
+      },
+      "e": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "vowel_e",
+          "hint": "唇を丸めずに出す音",
+          "recording": "第1課・練習カード 19"
+        },
+        "lips": [
+          0.67,
+          0.23
+        ],
+        "sourceClip": "audios/audio-6604bbb956ec5.mp3",
+        "status": "draft",
+        "word": "river",
+        "syllable": "he",
+        "marked": "é"
+      },
+      "i": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "vowel_i",
+          "hint": "唇を横に引く音",
+          "recording": "第1課・練習カード 19"
+        },
+        "lips": [
+          0.82,
+          0.1
+        ],
+        "sourceClip": "audios/audio-6604bfcae25f8.mp3",
+        "status": "draft",
+        "word": "rice",
+        "syllable": "mi",
+        "marked": "ǐ"
+      },
+      "u": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "vowel_u",
+          "hint": "唇をすぼめる音",
+          "recording": "第1課・練習カード 19"
+        },
+        "lips": [
+          0.31,
+          0.17
+        ],
+        "sourceClip": "audios/audio-6604c0f45c866.mp3",
+        "status": "draft",
+        "word": "book",
+        "syllable": "shu",
+        "marked": "ū"
+      },
+      "umlaut": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "vowel_umlaut",
+          "hint": "「イ」の舌で唇を丸める音",
+          "recording": "第1課・練習カード 19"
+        },
+        "lips": [
+          0.34,
+          0.19
+        ],
+        "sourceClip": "audios/audio-6604c7cf5be10.mp3",
+        "status": "draft",
+        "word": "fish",
+        "syllable": "yu",
+        "marked": "ǘ",
+        "note": "ü が単独で音節になるときは、yu と書きます。"
+      },
+      "ai": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "final_ai",
+          "hint": "大きく開いてから、口を狭める音"
+        },
+        "status": "draft",
+        "gesture": "tongue",
+        "word": "love",
+        "syllable": "ai_love",
+        "marked": "ài"
+      },
+      "ei": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "final_ei",
+          "hint": "口角を少しずつ横に引く音"
+        },
+        "status": "draft",
+        "gesture": "tongue",
+        "word": "cup",
+        "syllable": "bei",
+        "marked": "ēi"
+      },
+      "ui": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "final_uei",
+          "hint": "丸い唇から、横に広げる音"
+        },
+        "status": "draft",
+        "gesture": "tongue",
+        "word": "water",
+        "syllable": "shui",
+        "marked": "uǐ",
+        "note": "子音のあとでは uei を ui と書きます。"
+      },
+      "ao": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "final_ao",
+          "hint": "大きく開いてから唇を丸める音"
+        },
+        "status": "draft",
+        "gesture": "tongue",
+        "word": "cat",
+        "syllable": "mao",
+        "marked": "āo"
+      },
+      "ou": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "final_ou",
+          "hint": "丸めた唇をさらにすぼめる音"
+        },
+        "status": "draft",
+        "gesture": "tongue",
+        "word": "dog",
+        "syllable": "gou",
+        "marked": "ǒu"
+      },
+      "iu": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "final_iou",
+          "hint": "横に引いた唇を丸める音"
+        },
+        "status": "draft",
+        "gesture": "tongue",
+        "word": "cow",
+        "syllable": "niu",
+        "marked": "iú",
+        "note": "子音のあとでは iou を iu と書きます。"
+      },
+      "ie": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "final_ie",
+          "hint": "横に引いた口を少し開く音"
+        },
+        "status": "draft",
+        "gesture": "tongue",
+        "word": "shoe",
+        "syllable": "xie",
+        "marked": "ié"
+      },
+      "umlaut_e": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "final_ue",
+          "hint": "丸い唇をほどきながら出す音"
+        },
+        "status": "draft",
+        "gesture": "tongue",
+        "word": "moon",
+        "syllable": "yue",
+        "marked": "üè",
+        "note": "üe が単独で音節になるときは、yue と書きます。"
+      },
+      "er": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "art": "intro_sounds",
+          "demo": "final_er",
+          "hint": "舌先を少し反らして出す一つの音",
+          "recording": "第5課・練習カード 39"
+        },
+        "status": "draft",
+        "gesture": "tongue",
+        "lips": [
+          0.63,
+          0.25
+        ],
+        "sourceClip": "audios/audio-668309b84bdaa.mp3",
+        "word": "ear",
+        "syllable": "er_ear",
+        "marked": "ěr"
+      },
+      "an": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "nasal_an",
+          "art": "intro_sounds",
+          "hint": "舌先で止める音",
+          "recording": "第6課・練習カード 45"
+        },
+        "sourceClip": "audios/audio-669ad56ec04d3.mp3",
+        "status": "draft",
+        "nasal": {
+          "start": "a",
+          "end": "n"
+        },
+        "syllable": "fan",
+        "word": "meal",
+        "marked": "àn"
+      },
+      "en": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "nasal_en",
+          "art": "intro_sounds",
+          "hint": "舌先で止める音",
+          "recording": "第6課・練習カード 45"
+        },
+        "sourceClip": "audios/audio-669ad5834ca4b.mp3",
+        "status": "draft",
+        "nasal": {
+          "start": "e",
+          "end": "n"
+        },
+        "syllable": "men",
+        "word": "door",
+        "marked": "én"
+      },
+      "in": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "nasal_in",
+          "art": "intro_sounds",
+          "hint": "舌先で止める音",
+          "recording": "第6課・練習カード 45"
+        },
+        "sourceClip": "audios/audio-669ad5a8b6927.mp3",
+        "status": "draft",
+        "nasal": {
+          "start": "i",
+          "end": "n"
+        },
+        "syllable": "xin",
+        "word": "heart",
+        "marked": "īn"
+      },
+      "un": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "nasal_un",
+          "art": "intro_sounds",
+          "hint": "舌先で止める音",
+          "recording": "第7課・練習カード 57"
+        },
+        "sourceClip": "audios/audio-669f221fd3293.mp3",
+        "status": "draft",
+        "nasal": {
+          "start": "ue",
+          "end": "n"
+        },
+        "syllable": "chun",
+        "word": "spring",
+        "marked": "ūn",
+        "note": "子音のあとでは uen を un と書きます。"
+      },
+      "umlaut_n": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "nasal_umlaut_n",
+          "art": "intro_sounds",
+          "hint": "舌先で止める音",
+          "recording": "第6課・練習カード 45"
+        },
+        "sourceClip": "audios/audio-669ad5c33cf0e.mp3",
+        "status": "draft",
+        "nasal": {
+          "start": "ü",
+          "end": "n"
+        },
+        "syllable": "yun",
+        "word": "cloud",
+        "marked": "ǘn",
+        "note": "ün が単独で音節になるときは、yun と書きます。"
+      },
+      "ang": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "nasal_ang",
+          "art": "intro_sounds",
+          "hint": "舌の奥で止める音",
+          "recording": "第6課・練習カード 45"
+        },
+        "sourceClip": "audios/audio-669ad60fe18e2.mp3",
+        "status": "draft",
+        "nasal": {
+          "start": "a",
+          "end": "ng"
+        },
+        "syllable": "tang",
+        "word": "candy",
+        "marked": "áng"
+      },
+      "eng": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "nasal_eng",
+          "art": "intro_sounds",
+          "hint": "舌の奥で止める音",
+          "recording": "第6課・練習カード 45"
+        },
+        "sourceClip": "audios/audio-669ad6201c87b.mp3",
+        "status": "draft",
+        "nasal": {
+          "start": "e",
+          "end": "ng"
+        },
+        "syllable": "feng",
+        "word": "wind",
+        "marked": "ēng"
+      },
+      "ing": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "nasal_ing",
+          "art": "intro_sounds",
+          "hint": "舌の奥で止める音",
+          "recording": "第6課・練習カード 45"
+        },
+        "sourceClip": "audios/audio-669ad62cedb49.mp3",
+        "status": "draft",
+        "nasal": {
+          "start": "i",
+          "end": "ng"
+        },
+        "syllable": "bing",
+        "word": "ice",
+        "marked": "īng"
+      },
+      "ong": {
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "nasal_ong",
+          "art": "intro_sounds",
+          "hint": "舌の奥で止める音",
+          "recording": "第6課・練習カード 45"
+        },
+        "sourceClip": "audios/audio-669ad63d1bb9d.mp3",
+        "status": "draft",
+        "nasal": {
+          "start": "o",
+          "end": "ng"
+        },
+        "syllable": "zhong",
+        "word": "bell",
+        "marked": "ōng"
+      },
+      "tone1": {
+        "tone": 1,
+        "word": "cat",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        },
+        "clip": "tone_ma1",
+        "pair": [
+          "tone1",
+          "tone2"
+        ]
+      },
+      "tone2": {
+        "tone": 2,
+        "word": "fish",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        },
+        "clip": "tone_ma2",
+        "pair": [
+          "tone1",
+          "tone2"
+        ]
+      },
+      "tone3": {
+        "tone": 3,
+        "word": "water",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        },
+        "clip": "tone_ma3",
+        "pair": [
+          "tone3",
+          "tone4"
+        ]
+      },
+      "tone4": {
+        "tone": 4,
+        "word": "meal",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        },
+        "clip": "tone_ma4",
+        "pair": [
+          "tone3",
+          "tone4"
+        ]
+      },
+      "tone0": {
+        "tone": 0,
+        "word": "tone0",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ],
+          "demo": "tone_mama",
+          "recording": "第20課・妈妈"
+        },
+        "example": {
+          "text": "妈妈",
+          "ja": "お母さん"
+        },
+        "parts": [
+          "mā",
+          "ma"
+        ]
+      },
+      "ba": {
+        "syllable": "ba",
+        "word": "eight",
+        "marked": "ā",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        },
+        "part": "initial",
+        "other": "pa"
+      },
+      "pa": {
+        "syllable": "pa",
+        "word": "lie",
+        "marked": "ā",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        },
+        "part": "initial",
+        "other": "ba"
+      },
+      "mao": {
+        "syllable": "mao",
+        "word": "cat",
+        "marked": "āo",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        },
+        "part": "final",
+        "other": "ba"
+      },
+      "fan": {
+        "syllable": "fan",
+        "word": "meal",
+        "marked": "àn",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        },
+        "part": "final",
+        "other": "mao"
+      },
+      "spell_yu": {
+        "source": "umlaut",
+        "word": "fish",
+        "syllable": "yu",
+        "from": "ü",
+        "to": "yu",
+        "other": "yue",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        }
+      },
+      "spell_yue": {
+        "source": "umlaut_e",
+        "word": "moon",
+        "syllable": "yue",
+        "from": "üe",
+        "to": "yue",
+        "other": "yun",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        }
+      },
+      "spell_yun": {
+        "source": "umlaut_n",
+        "word": "cloud",
+        "syllable": "yun",
+        "from": "ün",
+        "to": "yun",
+        "other": "yu",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        }
+      },
+      "spell_ui": {
+        "source": "ui",
+        "word": "water",
+        "syllable": "shui",
+        "from": "uei",
+        "to": "ui",
+        "other": "iu",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        }
+      },
+      "spell_iu": {
+        "source": "iu",
+        "word": "cow",
+        "syllable": "niu",
+        "from": "iou",
+        "to": "iu",
+        "other": "ui",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        }
+      },
+      "spell_un": {
+        "source": "un",
+        "word": "spring",
+        "syllable": "chun",
+        "from": "uen",
+        "to": "un",
+        "other": "ui",
+        "flow": {
+          "steps": [
+            "intro",
+            "mouth",
+            "build",
+            "word",
+            "practice"
+          ]
+        }
+      }
+    },
+    "tones": {
+      "0": {
+        "label": "軽声",
+        "hint": "「妈妈」の後ろの ma は短く、軽く。"
+      },
+      "1": {
+        "label": "第一声",
+        "hint": "高いところで平らに伸ばします。",
+        "points": [
+          5,
+          5
+        ]
+      },
+      "2": {
+        "label": "第二声",
+        "hint": "中くらいの高さから上げます。",
+        "points": [
+          3,
+          5
+        ]
+      },
+      "3": {
+        "label": "第三声",
+        "hint": "一音ずつ読むときは、低く下げてから上げます。",
+        "points": [
+          2,
+          1,
+          4
+        ]
+      },
+      "4": {
+        "label": "第四声",
+        "hint": "高いところから低いところへ一気に下げます。",
+        "points": [
+          5,
+          1
+        ]
+      }
+    }
+  },
+  "videoReferences": {
+    "credit": "Mastering Mandarin Sounds · © 2025 Huiqiang Zheng",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "source": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation/",
+    "files": {
+      "demo_b": "reference/b.mp4",
+      "demo_p": "reference/p.mp4",
+      "demo_m": "reference/m.mp4",
+      "demo_f": "reference/f.mp4",
+      "demo_d": "reference/d.mp4",
+      "demo_t": "reference/t.mp4",
+      "demo_n": "reference/n.mp4",
+      "demo_l": "reference/l.mp4",
+      "demo_g": "reference/g.mp4",
+      "demo_k": "reference/k.mp4",
+      "demo_h": "reference/h.mp4",
+      "demo_j": "reference/j.mp4",
+      "demo_q": "reference/q.mp4",
+      "demo_x": "reference/x.mp4",
+      "demo_z": "reference/z.mp4",
+      "demo_c": "reference/c.mp4",
+      "demo_s": "reference/s.mp4",
+      "demo_zh": "reference/zh.mp4",
+      "demo_ch": "reference/ch.mp4",
+      "demo_sh": "reference/sh.mp4",
+      "demo_r": "reference/r.mp4",
+      "vowel_a": "reference/vowel_a.mp4",
+      "vowel_o": "reference/vowel_o.mp4",
+      "vowel_e": "reference/vowel_e.mp4",
+      "vowel_i": "reference/vowel_i.mp4",
+      "vowel_u": "reference/vowel_u.mp4",
+      "vowel_umlaut": "reference/vowel_umlaut.mp4",
+      "final_ai": "reference/final_ai.mp4",
+      "final_ei": "reference/final_ei.mp4",
+      "final_uei": "reference/final_uei.mp4",
+      "final_ao": "reference/final_ao.mp4",
+      "final_ou": "reference/final_ou.mp4",
+      "final_iou": "reference/final_iou.mp4",
+      "final_ie": "reference/final_ie.mp4",
+      "final_ue": "reference/final_ue.mp4",
+      "final_er": "reference/final_er.mp4",
+      "nasal_an": "reference/nasal_an.mp4",
+      "nasal_en": "reference/nasal_en.mp4",
+      "nasal_in": "reference/nasal_in.mp4",
+      "nasal_un": "reference/nasal_un.mp4",
+      "nasal_umlaut_n": "reference/nasal_umlaut_n.mp4",
+      "nasal_ang": "reference/nasal_ang.mp4",
+      "nasal_eng": "reference/nasal_eng.mp4",
+      "nasal_ing": "reference/nasal_ing.mp4",
+      "nasal_ong": "reference/nasal_ong.mp4",
+      "tone_mama": "reference/tone_mama.mp3"
+    },
+    "sources": {
+      "demo_d": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-%E5%94%87%E9%BD%BF%E9%9F%B3/",
+      "demo_t": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-%E5%94%87%E9%BD%BF%E9%9F%B3/",
+      "demo_n": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-%E5%94%87%E9%BD%BF%E9%9F%B3/",
+      "demo_l": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-%E5%94%87%E9%BD%BF%E9%9F%B3/",
+      "demo_g": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-%e8%88%8c%e9%9d%a2%e9%9f%b3/",
+      "demo_k": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-%e8%88%8c%e9%9d%a2%e9%9f%b3/",
+      "demo_h": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-%e8%88%8c%e9%9d%a2%e9%9f%b3/",
+      "demo_j": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-jqx/",
+      "demo_q": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-jqx/",
+      "demo_x": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-jqx/",
+      "demo_z": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-zcs/",
+      "demo_c": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-zcs/",
+      "demo_s": "https://pressbooks.uiowa.edu/zheng/chapter/pronunciation-zcs/",
+      "demo_zh": "https://pressbooks.uiowa.edu/zheng/chapter/pronuncation-%e5%8d%b7%e8%88%8c%e9%9f%b3/",
+      "demo_ch": "https://pressbooks.uiowa.edu/zheng/chapter/pronuncation-%e5%8d%b7%e8%88%8c%e9%9f%b3/",
+      "demo_sh": "https://pressbooks.uiowa.edu/zheng/chapter/pronuncation-%e5%8d%b7%e8%88%8c%e9%9f%b3/",
+      "demo_r": "https://pressbooks.uiowa.edu/zheng/chapter/pronuncation-%e5%8d%b7%e8%88%8c%e9%9f%b3/",
+      "vowel_a": "https://pressbooks.uiowa.edu/zheng/chapter/interactive-pinyin-exercise/",
+      "vowel_o": "https://pressbooks.uiowa.edu/zheng/chapter/interactive-pinyin-exercise/",
+      "vowel_e": "https://pressbooks.uiowa.edu/zheng/chapter/interactive-pinyin-exercise/",
+      "vowel_i": "https://pressbooks.uiowa.edu/zheng/chapter/interactive-pinyin-exercise/",
+      "vowel_u": "https://pressbooks.uiowa.edu/zheng/chapter/interactive-pinyin-exercise/",
+      "vowel_umlaut": "https://pressbooks.uiowa.edu/zheng/chapter/interactive-pinyin-exercise/",
+      "final_ai": "https://pressbooks.uiowa.edu/zheng/chapter/compound-vowels-ai-ei-ao-ou-ia-ie-ua-uo-ue/",
+      "final_ei": "https://pressbooks.uiowa.edu/zheng/chapter/compound-vowels-ai-ei-ao-ou-ia-ie-ua-uo-ue/",
+      "final_uei": "https://pressbooks.uiowa.edu/zheng/chapter/compound-vowels-ai-ei-ao-ou-ia-ie-ua-uo-ue/",
+      "final_ao": "https://pressbooks.uiowa.edu/zheng/chapter/ao-ou-iou-%e5%a4%8d%e9%9f%b5%e6%af%8d/",
+      "final_ou": "https://pressbooks.uiowa.edu/zheng/chapter/ao-ou-iou-%e5%a4%8d%e9%9f%b5%e6%af%8d/",
+      "final_iou": "https://pressbooks.uiowa.edu/zheng/chapter/ao-ou-iou-%e5%a4%8d%e9%9f%b5%e6%af%8d/",
+      "final_ie": "https://pressbooks.uiowa.edu/zheng/chapter/ia-ie-ua-uo-ue-er/",
+      "final_ue": "https://pressbooks.uiowa.edu/zheng/chapter/ia-ie-ua-uo-ue-er/",
+      "final_er": "https://pressbooks.uiowa.edu/zheng/chapter/lesson-4/",
+      "nasal_an": "https://pressbooks.uiowa.edu/zheng/chapter/ie-ue-er-an%e3%80%81en%e3%80%81in%e3%80%81un%e3%80%81un/",
+      "nasal_en": "https://pressbooks.uiowa.edu/zheng/chapter/ie-ue-er-an%e3%80%81en%e3%80%81in%e3%80%81un%e3%80%81un/",
+      "nasal_in": "https://pressbooks.uiowa.edu/zheng/chapter/ie-ue-er-an%e3%80%81en%e3%80%81in%e3%80%81un%e3%80%81un/",
+      "nasal_un": "https://pressbooks.uiowa.edu/zheng/chapter/learning-compound-vowels-iao-iou-uai-uei-ian-uan-uan-uen-iang-uang-iong-ueng/",
+      "nasal_umlaut_n": "https://pressbooks.uiowa.edu/zheng/chapter/ie-ue-er-an%e3%80%81en%e3%80%81in%e3%80%81un%e3%80%81un/",
+      "nasal_ang": "https://pressbooks.uiowa.edu/zheng/chapter/ie-ue-er-an%e3%80%81en%e3%80%81in%e3%80%81un%e3%80%81un/",
+      "nasal_eng": "https://pressbooks.uiowa.edu/zheng/chapter/ie-ue-er-an%e3%80%81en%e3%80%81in%e3%80%81un%e3%80%81un/",
+      "nasal_ing": "https://pressbooks.uiowa.edu/zheng/chapter/ie-ue-er-an%e3%80%81en%e3%80%81in%e3%80%81un%e3%80%81un/",
+      "nasal_ong": "https://pressbooks.uiowa.edu/zheng/chapter/ie-ue-er-an%e3%80%81en%e3%80%81in%e3%80%81un%e3%80%81un/",
+      "tone_mama": "https://pressbooks.uiowa.edu/zheng/chapter/tone-drills/"
+    }
+  },
+  "initialGroups": [
+    {
+      "lesson": "lesson",
+      "pair": [
+        "b",
+        "p"
+      ],
+      "example": "m",
+      "hint": "唇を使う"
+    },
+    {
+      "lesson": "tongue",
+      "pair": [
+        "d",
+        "t"
+      ],
+      "extraPairs": [
+        [
+          "n",
+          "l"
+        ]
+      ],
+      "example": "d",
+      "hint": "舌先を上の歯ぐきに"
+    },
+    {
+      "lesson": "velar",
+      "pair": [
+        "g",
+        "k"
+      ],
+      "example": "g",
+      "hint": "舌の奥を使う"
+    },
+    {
+      "lesson": "palatal",
+      "pair": [
+        "j",
+        "q"
+      ],
+      "example": "j",
+      "hint": "舌先を下の歯の裏に"
+    },
+    {
+      "lesson": "dental",
+      "pair": [
+        "z",
+        "c"
+      ],
+      "example": "c",
+      "hint": "舌先を前に"
+    },
+    {
+      "lesson": "retroflex",
+      "pair": [
+        "zh",
+        "ch"
+      ],
+      "example": "sh",
+      "hint": "舌先を少し反らす"
+    }
+  ],
+  "nasalPairs": [
+    [
+      "an",
+      "ang"
+    ],
+    [
+      "en",
+      "eng"
+    ],
+    [
+      "in",
+      "ing"
+    ]
+  ],
+  "upcoming": {},
+  "review": {
+    "imageConflicts": [["lie", "dog"], ["meal", "rice"]],
+    "weights": [
+      60,
+      30,
+      10
+    ],
+    "days": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "images": [
+      "eight",
+      "lie",
+      "cat",
+      "meal",
+      "drop",
+      "kick",
+      "pear",
+      "mushroom",
+      "cry",
+      "chicken",
+      "grass",
+      "pig",
+      "book",
+      "mother",
+      "wave",
+      "river",
+      "rice",
+      "fish",
+      "cup",
+      "dog",
+      "cow",
+      "shoe",
+      "moon",
+      "ear",
+      "door",
+      "cloud",
+      "candy",
+      "ice",
+      "bell"
+    ],
+    "orders": {
+      "like": [
+        [
+          "我",
+          "喜欢",
+          "猫"
+        ]
+      ],
+      "like_dog": [
+        [
+          "我",
+          "喜欢",
+          "狗"
+        ]
+      ],
+      "my_book": [
+        [
+          "这",
+          "是",
+          "我的",
+          "书"
+        ]
+      ],
+      "want_candy": [
+        [
+          "我",
+          "想",
+          "吃",
+          "糖"
+        ]
+      ],
+      "hot_today": [
+        [
+          "今天",
+          "很",
+          "热"
+        ]
+      ]
+    },
+    "assembly": {
+      "ba": [
+        "ā",
+        "āo"
+      ],
+      "pa": [
+        "ā",
+        "āo"
+      ],
+      "mao": [
+        "āo",
+        "ā"
+      ],
+      "fan": [
+        "àn",
+        "ā"
+      ]
+    },
+    "tones": [
+      [
+        "tone1",
+        "tone4"
+      ],
+      [
+        "tone2",
+        "tone3"
+      ]
+    ],
+    "groups": [
+      "lesson",
+      "tongue",
+      "velar",
+      "palatal",
+      "retroflex",
+      "dental",
+      "simple_finals",
+      "compound_finals",
+      "er",
+      "front_nasal",
+      "back_nasal",
+      "tones",
+      "blending",
+      "spelling"
+    ]
+  }
+}
